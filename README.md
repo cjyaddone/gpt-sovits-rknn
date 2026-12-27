@@ -1,7 +1,7 @@
 ![GPT-SoVITS RKNN on RK3588S](assets/hero.svg)
 
 <p align="center">
-  <strong>English</strong>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="docs/deployment.md">Deployment (中文)</a>　·　<a href="docs/experiments.md">Experiments (中文)</a>　·　<a href="benchmarks/">Measurements</a>
+  <strong>English</strong>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="docs/deployment.md">Deployment</a>　·　<a href="docs/experiments.md">Experiments</a>　·　<a href="benchmarks/">Measurements</a>
 </p>
 
 # Offline multilingual speech synthesis on RK3588S

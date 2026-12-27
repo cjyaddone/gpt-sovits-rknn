@@ -1,21 +1,21 @@
 ![GPT-SoVITS RKNN · RK3588S 离线语音合成](assets/hero.svg)
 
 <p align="center">
-  <strong>中文</strong>　·　<a href="README.md">English</a>　·　<a href="docs/deployment.md">上板指南</a>　·　<a href="docs/experiments.md">实验索引</a>　·　<a href="benchmarks/">实测数据</a>
+  <strong>中文</strong>　·　<a href="README.md">English</a>　·　<a href="docs/deployment.zh-CN.md">上板指南</a>　·　<a href="docs/experiments.zh-CN.md">实验索引</a>　·　<a href="benchmarks/README.zh-CN.md">实测数据</a>
 </p>
 
 # GPT-SoVITS 在 RK3588S 上的端侧推理
 
 把 GPT-SoVITS V5 Turbo 的多语言语音合成链路从 RTX 3090 迁移到 8 GB 的 RK3588S。参考录音、文本前端、语义生成和波形合成都在板上处理。浏览器接收 48 kHz PCM 音频，合成结束后可下载 WAV。
 
-**普通话 · English · 日本語 · 한국어 · 粵語**　流式版支持上游的 11 种语言模式，可自动分段，也可分别指定参考录音和目标文本的语言。[多语言配置与示例](docs/languages.md)
+**普通话 · English · 日本語 · 한국어 · 粵語**　流式版支持上游的 11 种语言模式，可自动分段，也可分别指定参考录音和目标文本的语言。[多语言配置与示例](docs/languages.zh-CN.md)
 
 | 使用场景 | 关键结果 | 板端配置 |
 |---|---|---|
 | **交互式朗读** | 浏览器起播中位数 **2.76 秒**，预热后 **6/6** 次低于 3 秒 | ARM 自回归 S1 · 22 层 DiT · 三核 NPU 流水线 |
 | **整段生成** | 生成 10 秒音频的中位耗时 **7.31 → 4.41 秒**，RTF **0.441** | 日语 Masked S1 · 11 层两步 DiT · RKNN WaveNet · 混合声码器窗口 |
 
-两行均为日语实测。流式计时从提交文本到 Chromium 的 Web Audio 输出时钟到达首个音频片段，包含传输和缓冲。整段测试使用两组文本与参考录音，每组重复三次，五种配置共 30 次。两组均为预热后、单请求运行。[测量方法与边界](benchmarks/README.md)
+两行均为日语实测。流式计时从提交文本到 Chromium 的 Web Audio 输出时钟到达首个音频片段，包含传输和缓冲。整段测试使用两组文本与参考录音，每组重复三次，五种配置共 30 次。两组均为预热后、单请求运行。[测量方法与边界](benchmarks/README.zh-CN.md)
 
 ## 一条语音，两种执行方式
 
@@ -58,7 +58,7 @@ flowchart LR
 
 ### 速度之外还要看漏词
 
-另一次长句测试使用了 988 个目标音素。快速版组合的 ASR 音素错误率从 6.68% 降至 4.45%，但删除由 3 个增至 6 个。22 层一步蒸馏仅出现 1 个删除，耗时 8.82 秒。对漏读敏感的应用值得单独评估这条路线。小样本 ASR 和声纹指标无法判定金属音或自然度。[盲听记录](docs/lab/blind-review.md) · [全部实验与未采用方案](docs/experiments.md)
+另一次长句测试使用了 988 个目标音素。快速版组合的 ASR 音素错误率从 6.68% 降至 4.45%，但删除由 3 个增至 6 个。22 层一步蒸馏仅出现 1 个删除，耗时 8.82 秒。对漏读敏感的应用值得单独评估这条路线。小样本 ASR 和声纹指标无法判定金属音或自然度。[盲听记录](docs/lab/blind-review.md) · [全部实验与未采用方案](docs/experiments.zh-CN.md)
 
 ## 快速验证
 
@@ -71,7 +71,7 @@ python -m unittest discover -s tests -v
 
 安装 Node.js 后可用 `bash scripts/verify.sh` 一次执行上述检查及 JavaScript、Shell 语法检查。
 
-要实际合成语音，请按[部署指南](docs/deployment.md)准备上游源码、权重与参考音频。建议从通用流式版开始，它可以直接使用 V5 Turbo 底模。快速版需要自行训练的 S1 与 DiT 学生模型。目前的 D 学生仅适用于日语。仓库不包含模型权重、语音数据、编译产物或个人服务记录。
+要实际合成语音，请按[部署指南](docs/deployment.zh-CN.md)准备上游源码、权重与参考音频。建议从通用流式版开始，它可以直接使用 V5 Turbo 底模。快速版需要自行训练的 S1 与 DiT 学生模型。目前的 D 学生仅适用于日语。仓库不包含模型权重、语音数据、编译产物或个人服务记录。
 
 ## WebUI
 
