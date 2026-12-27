@@ -1,0 +1,16 @@
+[Unit]
+Description=GPT-SoVITS V5 Turbo on RK3588S
+
+[Service]
+Type=simple
+WorkingDirectory=%h/gpt-sovits-RKNN
+Environment=PYTHONPATH=%h/gpt-sovits-RKNN:%h/gpt-sovits-RKNN/tools:%h/gpt-sovits-RKNN/GPT_SoVITS:%h/gpt-sovits-RKNN/vendor/GPT-SoVITS
+Environment=LD_LIBRARY_PATH=%h/rknn-sdk HF_HUB_OFFLINE=1
+Environment=MALLOC_ARENA_MAX=2 MALLOC_TRIM_THRESHOLD_=131072 MALLOC_MMAP_THRESHOLD_=131072
+ExecStart=/usr/bin/taskset -c 4-7 %h/gpt-sovits-RKNN/.venv/bin/python -u tools/v5turbo_webui.py --mode stream --board-root %h/gpt-sovits-RKNN/runtime --state %h/.local/share/gpt-sovits-rknn --bind 127.0.0.1 --port 7865
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

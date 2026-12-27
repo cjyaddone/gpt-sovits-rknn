@@ -1,0 +1,51 @@
+{
+  "reference_language": "ja",
+  "reference": "Ri05",
+  "sample_rate": 48000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "checks": [
+    {
+      "language": "en",
+      "backend": "RK3588S stream",
+      "seed": 876,
+      "text": "Good morning! Let's take a walk by the river.",
+      "samples": 132480
+    },
+    {
+      "language": "yue",
+      "backend": "RK3588S stream",
+      "seed": 876,
+      "text": "早晨，今日天氣好好，一齊出去行吓啦！",
+      "samples": 190080
+    },
+    {
+      "language": "ja",
+      "backend": "RK3588S stream",
+      "seed": 876,
+      "text": "朝の船に乗るため、まだ店が開いていない通りを港へ向かいました。",
+      "samples": 272640
+    },
+    {
+      "language": "zh",
+      "backend": "CPU + RTX 3090",
+      "seed": 876,
+      "text": "你好，今天天气很好。",
+      "samples": 117120
+    },
+    {
+      "language": "ko",
+      "backend": "CPU + RTX 3090",
+      "seed": 876,
+      "text": "오늘 날씨가 좋네요.",
+      "samples": 72960
+    },
+    {
+      "language": "auto",
+      "backend": "CPU + RTX 3090",
+      "seed": 876,
+      "text": "你好。Good morning!",
+      "samples": 88320
+    }
+  ]
+}

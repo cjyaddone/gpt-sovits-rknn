@@ -1,0 +1,248 @@
+[
+  {
+    "variant": "plain-one",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 1,
+    "seed": 876,
+    "front_ms": 11.434566928073764,
+    "s1_ms": 97.41328901145607,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 891.7716420255601,
+    "dit_ms": 2526.0294480249286,
+    "vocoder_ms": 1531.0060499468818,
+    "total_ms": 5057.6549959369,
+    "chunk_ms": [
+      842.3266579629853,
+      841.1428061081097,
+      840.8724359469488
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.50576549959369,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "plain-one",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 1,
+    "seed": 876,
+    "front_ms": 10.22417307831347,
+    "s1_ms": 95.97219293937087,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 906.9578429916874,
+    "dit_ms": 2522.3641459597275,
+    "vocoder_ms": 1532.7466820599511,
+    "total_ms": 5068.26503702905,
+    "chunk_ms": [
+      839.1096369596198,
+      840.7484799390659,
+      840.9170600352809
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.506826503702905,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "plain-one",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 2,
+    "seed": 876,
+    "front_ms": 10.976950987242162,
+    "s1_ms": 98.30810502171516,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 887.8805929562077,
+    "dit_ms": 2524.437271989882,
+    "vocoder_ms": 1529.5591200701892,
+    "total_ms": 5051.162041025236,
+    "chunk_ms": [
+      841.1340559832752,
+      841.1477640038356,
+      840.632108040154
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5051162041025237,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "plain-one",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 2,
+    "seed": 876,
+    "front_ms": 10.388670023530722,
+    "s1_ms": 98.58314204029739,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 891.7935159988701,
+    "dit_ms": 2524.9214289942756,
+    "vocoder_ms": 1531.7655350081623,
+    "total_ms": 5057.452292065136,
+    "chunk_ms": [
+      838.9442659681663,
+      844.6045289747417,
+      839.6626269677654
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5057452292065137,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "plain-one",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 3,
+    "seed": 876,
+    "front_ms": 10.716497083194554,
+    "s1_ms": 97.63261897023767,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 966.411171015352,
+    "dit_ms": 2592.09035593085,
+    "vocoder_ms": 1530.0774010829628,
+    "total_ms": 5196.928044082597,
+    "chunk_ms": [
+      883.5470949998125,
+      863.463032990694,
+      843.404927989468
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5196928044082597,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "plain-one",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 3,
+    "seed": 876,
+    "front_ms": 15.529486001469195,
+    "s1_ms": 97.03617205377668,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 897.9111040243879,
+    "dit_ms": 2525.6864560069516,
+    "vocoder_ms": 1531.081298016943,
+    "total_ms": 5067.244516103528,
+    "chunk_ms": [
+      840.4457359574735,
+      841.1095560295507,
+      841.0800979472697
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 1,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5067244516103528,
+    "clipped_samples": 0
+  }
+]

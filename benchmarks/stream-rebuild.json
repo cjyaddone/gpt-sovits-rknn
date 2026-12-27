@@ -1,0 +1,206 @@
+[
+  {
+    "case": "short",
+    "seed": 876,
+    "first_http_ms": 2083.35,
+    "late_ms": 0.0,
+    "queue_ms": 5.04,
+    "steps": [
+      2
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2072.689388995059,
+    "duration_s": 1.52,
+    "total_ms": 2189.6316879428923,
+    "rtf": 1.440547163120324,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 38
+  },
+  {
+    "case": "normal",
+    "seed": 876,
+    "first_http_ms": 2631.19,
+    "late_ms": 0.0,
+    "queue_ms": 4.13,
+    "steps": [
+      2,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2622.397495084442,
+    "duration_s": 4.56,
+    "total_ms": 4975.166478077881,
+    "rtf": 1.091045280280237,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 114
+  },
+  {
+    "case": "story",
+    "seed": 876,
+    "first_http_ms": 2532.47,
+    "late_ms": 0.0,
+    "queue_ms": 5.61,
+    "steps": [
+      2,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2521.602707915008,
+    "duration_s": 13.08,
+    "total_ms": 11882.1623979602,
+    "rtf": 0.9084222016789144,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 327
+  },
+  {
+    "case": "short",
+    "seed": 876,
+    "first_http_ms": 2073.75,
+    "late_ms": 0.0,
+    "queue_ms": 5.28,
+    "steps": [
+      2
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2060.915331938304,
+    "duration_s": 1.52,
+    "total_ms": 2177.5155119830742,
+    "rtf": 1.4325759947257066,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 38
+  },
+  {
+    "case": "normal",
+    "seed": 876,
+    "first_http_ms": 2538.0,
+    "late_ms": 0.0,
+    "queue_ms": 5.25,
+    "steps": [
+      2,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2527.3522180505097,
+    "duration_s": 4.56,
+    "total_ms": 4879.246511030942,
+    "rtf": 1.0700101997874873,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 114
+  },
+  {
+    "case": "story",
+    "seed": 876,
+    "first_http_ms": 2549.1,
+    "late_ms": 0.0,
+    "queue_ms": 5.69,
+    "steps": [
+      2,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2537.659223075025,
+    "duration_s": 13.08,
+    "total_ms": 11462.392708053812,
+    "rtf": 0.8763297177411171,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 327
+  },
+  {
+    "case": "short",
+    "seed": 876,
+    "first_http_ms": 2066.0,
+    "late_ms": 0.0,
+    "queue_ms": 3.84,
+    "steps": [
+      2
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2057.260237983428,
+    "duration_s": 1.52,
+    "total_ms": 2173.9152499940246,
+    "rtf": 1.4302074013118582,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 38
+  },
+  {
+    "case": "normal",
+    "seed": 876,
+    "first_http_ms": 2591.64,
+    "late_ms": 0.0,
+    "queue_ms": 3.81,
+    "steps": [
+      2,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2582.217710907571,
+    "duration_s": 4.56,
+    "total_ms": 4918.0872809374705,
+    "rtf": 1.0785279124862874,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 114
+  },
+  {
+    "case": "story",
+    "seed": 876,
+    "first_http_ms": 2546.37,
+    "late_ms": 0.0,
+    "queue_ms": 4.05,
+    "steps": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "wav_match": true,
+    "first_pcm_ms": 2535.711803007871,
+    "duration_s": 13.08,
+    "total_ms": 11717.415135004558,
+    "rtf": 0.8958268451838347,
+    "npu_masks": [
+      7,
+      7
+    ],
+    "semantic_tokens": 327
+  }
+]

@@ -1,0 +1,3 @@
+f4eada1be94b9640de3ca5b25f027fd758f0f24486d3c8658ed98e9248b7a6e1  runtime/stream/dit-256.rknn
+0ca1aacd62c1800ff80f5d60600de8da789a00d8007c99d8cee4dde0d77bad85  runtime/stream/wavenet-2d.rknn
+7f48b44935a028b3c0cb89b30116b7a64b3ad76111fcf22b4edf0dded86e77da  runtime/stream/models/vocoder-136.rknn

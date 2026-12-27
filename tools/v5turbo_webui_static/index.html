@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff4f2">
+  <title>V5 Turbo · RK3588S</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <div><strong>V5 Turbo</strong><span>RK3588S</span></div>
+      </div>
+      <div class="health" id="health" data-state="loading" role="status"><span></span><b id="health-text">Connecting</b></div>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="primary-title">
+      <div><h1>Speech synthesis</h1><p id="model">V5 Turbo</p></div>
+      <a class="jump" href="#statistics">Inference stats <span aria-hidden="true">↓</span></a>
+    </div>
+
+    <div class="workspace">
+      <form class="panel compose" id="synthesis">
+        <div class="panel-heading">
+          <label for="text">Text to synthesize</label>
+          <button class="text-button" type="button" id="example">Try an example</button>
+        </div>
+        <textarea id="text" name="text" required maxlength="600" placeholder="Enter text to read aloud." spellcheck="false" lang="en"></textarea>
+        <div class="language-row">
+          <label for="language">Language</label>
+          <select id="language" name="language"><option value="en">English</option></select>
+          <span class="count" id="count">0 / 600</span>
+        </div>
+        <div class="inputs">
+          <div class="voice-input">
+            <div class="voice-heading"><label for="voice">Voice</label><button class="text-button" type="button" id="add-reference">Upload</button></div>
+            <select id="voice" name="voice"><option value="ri05">Ri05</option><option value="jsut">JSUT</option></select>
+          </div>
+          <label for="seed">Seed<input id="seed" name="seed" type="number" min="0" max="4294967295" step="1" value="876" placeholder="Random"></label>
+          <button type="submit" id="generate" class="primary" disabled><span aria-hidden="true" class="play-icon"></span> Generate</button>
+        </div>
+        <p class="form-message" id="form-message" role="status" hidden></p>
+      </form>
+
+      <section class="panel result" aria-labelledby="result-title">
+        <div class="panel-heading"><h2 id="result-title">Audio output</h2><span class="state-label" id="result-state" data-status="idle">Idle</span></div>
+        <div id="live" class="live" hidden>
+          <span id="live-note" role="status"></span>
+          <button type="button" class="text-button" id="stop-live">Stop playback</button>
+        </div>
+        <div class="empty-result" id="result-empty">
+          <span class="empty-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <p id="result-note" aria-live="polite">Generate speech to play or download a WAV file.</p>
+        </div>
+        <div id="result-ready" hidden>
+          <audio id="player" controls preload="metadata" aria-label="Play synthesized audio"></audio>
+          <div id="result-metrics" class="result-metrics"></div>
+          <div id="result-stages" class="result-stages" aria-label="Time per stage"></div>
+          <div class="result-footer"><span>48 kHz · PCM16</span><a id="download" class="text-button" download>Download WAV <span aria-hidden="true">↓</span></a></div>
+        </div>
+      </section>
+    </div>
+
+    <dialog id="reference-dialog" aria-labelledby="reference-title">
+      <form id="reference-upload" class="reference-upload">
+        <div class="panel-heading"><h2 id="reference-title">Upload reference audio</h2><button class="text-button" type="button" id="close-reference">Cancel</button></div>
+        <label for="reference-audio">Reference audio</label>
+        <input id="reference-audio" name="audio" type="file" accept=".wav,.mp3,.m4a,.flac,.ogg" required>
+        <small class="muted">3–10 seconds, up to 8 MiB. WAV, MP3, M4A, FLAC or OGG.</small>
+        <label for="reference-transcript">Japanese transcript</label>
+        <textarea id="reference-transcript" name="transcript" rows="3" required maxlength="400" lang="ja" placeholder="Enter the words exactly as spoken." spellcheck="false"></textarea>
+        <label for="reference-name">Voice name <span class="muted">(optional)</span></label>
+        <input id="reference-name" name="name" type="text" maxlength="48" placeholder="Defaults to the file name">
+        <p class="form-message" id="reference-message" role="status" hidden></p>
+        <button class="primary" type="submit" id="upload-reference">Upload and select</button>
+      </form>
+    </dialog>
+
+    <section class="statistics" id="statistics" aria-labelledby="stats-title">
+      <div class="section-heading">
+        <h2 id="stats-title">Inference stats</h2>
+        <div class="stats-controls">
+          <div class="periods" aria-label="Time range">
+            <button type="button" data-period="24h" aria-pressed="true">24 hours</button>
+            <button type="button" data-period="7d" aria-pressed="false">7 days</button>
+            <button type="button" data-period="all" aria-pressed="false">All time</button>
+          </div>
+          <a class="quiet-button" id="csv" href="/api/stats.csv?period=24h">Export CSV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="cards">
+        <article class="metric"><span>Total requests</span><strong id="total">—</strong><small id="total-note">Waiting for data</small></article>
+        <article class="metric"><span>Success rate</span><strong id="success-rate">—</strong><small id="success-note">Finished requests</small></article>
+        <article class="metric"><span>Median latency</span><strong id="p50">—</strong><small id="p95">P95 · —</small></article>
+        <article class="metric"><span>Mean real-time factor</span><strong id="rtf">—</strong><small id="audio-seconds">Total audio · —</small></article>
+      </div>
+
+      <div class="panel breakdown">
+        <div class="panel-heading"><h3>Average time per stage</h3><span id="stage-total" class="muted"></span></div>
+        <div class="stage-track" id="stage-track" aria-hidden="true"></div>
+        <div class="stage-legend" id="stage-legend"></div>
+      </div>
+
+      <div class="panel history">
+        <div class="panel-heading"><h3>Recent requests</h3><small class="muted">Last 30 requests</small></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Time</th><th scope="col">Text</th><th scope="col">Voice</th><th scope="col">Status</th><th scope="col">Inference</th><th scope="col">RTF</th><th scope="col">Action</th></tr></thead>
+            <tbody id="history"></tbody>
+          </table>
+          <p class="empty-history" id="empty-history">No requests in this time range.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

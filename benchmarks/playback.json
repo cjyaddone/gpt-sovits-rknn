@@ -1,0 +1,74 @@
+[
+  {
+    "case": "museum",
+    "repeat": 1,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 9.84,
+    "first_pcm_ms": 2657.193448045291,
+    "scheduled_ms": 2678.4000000953674,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2764.6946666666663
+  },
+  {
+    "case": "atelier",
+    "repeat": 1,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 10.32,
+    "first_pcm_ms": 2635.578165994957,
+    "scheduled_ms": 2660.699999809265,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2752.4616664759305
+  },
+  {
+    "case": "museum",
+    "repeat": 2,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 9.84,
+    "first_pcm_ms": 2591.401744983159,
+    "scheduled_ms": 2609.699999809265,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2698.976666571296
+  },
+  {
+    "case": "atelier",
+    "repeat": 2,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 10.32,
+    "first_pcm_ms": 2650.9031979367137,
+    "scheduled_ms": 2672.4000000953674,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2763.0666670481296
+  },
+  {
+    "case": "museum",
+    "repeat": 3,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 9.84,
+    "first_pcm_ms": 2664.5123879425228,
+    "scheduled_ms": 2682.199999809265,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2773.8746664759383
+  },
+  {
+    "case": "atelier",
+    "repeat": 3,
+    "seed": 876,
+    "language": "ja",
+    "browser": "161.0.8219.4",
+    "duration_s": 10.32,
+    "first_pcm_ms": 2633.2967940252274,
+    "scheduled_ms": 2650.300000190735,
+    "buffer_ms": 49.99999999999982,
+    "playback_ms": 2741.8266669527657
+  }
+]

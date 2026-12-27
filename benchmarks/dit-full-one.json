@@ -1,0 +1,34 @@
+{
+  "variant": "full-one",
+  "layers": 22,
+  "train_trajectories": 98,
+  "validation_trajectories": 40,
+  "adapter_parameters": 7569408,
+  "history": [
+    {
+      "step": 0,
+      "validation_mse": 0.017835976951755584,
+      "elapsed_s": 3.047558855265379
+    },
+    {
+      "step": 60,
+      "validation_mse": 0.0014451924507739022,
+      "elapsed_s": 16.440105500165373
+    },
+    {
+      "step": 120,
+      "validation_mse": 0.0014011850696988403,
+      "elapsed_s": 29.249106087256223
+    },
+    {
+      "step": 180,
+      "validation_mse": 0.0012453718358301558,
+      "elapsed_s": 41.75083510624245
+    },
+    {
+      "step": 240,
+      "validation_mse": 0.0010602408365230076,
+      "elapsed_s": 54.2161460891366
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "variant": "half-two",
+  "layers": 11,
+  "train_trajectories": 98,
+  "validation_trajectories": 40,
+  "adapter_parameters": 3784704,
+  "history": [
+    {
+      "step": 0,
+      "validation_mse": 0.03720658654347062,
+      "elapsed_s": 3.5984025318175554
+    },
+    {
+      "step": 60,
+      "validation_mse": 0.0145660693757236,
+      "elapsed_s": 13.131843869108707
+    },
+    {
+      "step": 120,
+      "validation_mse": 0.011787726526381447,
+      "elapsed_s": 22.58058043010533
+    },
+    {
+      "step": 180,
+      "validation_mse": 0.010495873453328386,
+      "elapsed_s": 32.01889659417793
+    },
+    {
+      "step": 240,
+      "validation_mse": 0.00994208141346462,
+      "elapsed_s": 41.49753331113607
+    }
+  ]
+}

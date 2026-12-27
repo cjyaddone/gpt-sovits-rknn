@@ -1,0 +1,1894 @@
+{
+  "quality": {
+    "cuda": {
+      "c": {
+        "natural": {
+          "all": {
+            "deletions": 197,
+            "substitutions": 490,
+            "insertions": 231,
+            "requests": 138,
+            "target_phones": 15270,
+            "per": 0.060117878192534384,
+            "mean_speaker_cosine": 0.924302758945935,
+            "mean_duration_s": 8.529565217391305,
+            "median_front_ms": 2.7471771463751793,
+            "median_s1_ms": 23.237525951117277,
+            "median_s2_ms": 33.96414406597614,
+            "median_dit_ms": 96.26759984530509,
+            "median_vocoder_ms": 15.553351026028395,
+            "median_total_ms": 171.88810952939093,
+            "median_rtf": 0.048871100749277835
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 101,
+              "substitutions": 246,
+              "insertions": 130,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.062475442043222,
+              "mean_speaker_cosine": 0.9235736079837965,
+              "mean_duration_s": 8.676521739130434,
+              "median_front_ms": 2.667719963937998,
+              "median_s1_ms": 19.129884894937277,
+              "median_s2_ms": 28.735623229295015,
+              "median_dit_ms": 79.43947520107031,
+              "median_vocoder_ms": 14.465746935456991,
+              "median_total_ms": 159.47934379801154,
+              "median_rtf": 0.04624854153409213
+            },
+            "ri05": {
+              "deletions": 96,
+              "substitutions": 244,
+              "insertions": 101,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.05776031434184676,
+              "mean_speaker_cosine": 0.9250319099080735,
+              "mean_duration_s": 8.382608695652173,
+              "median_front_ms": 2.751734107732773,
+              "median_s1_ms": 23.344717919826508,
+              "median_s2_ms": 34.194796811789274,
+              "median_dit_ms": 96.30129626020789,
+              "median_vocoder_ms": 15.575900673866272,
+              "median_total_ms": 185.71970192715526,
+              "median_rtf": 0.0534902434123473
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 138,
+              "substitutions": 327,
+              "insertions": 155,
+              "requests": 48,
+              "target_phones": 11844,
+              "per": 0.05234718000675447,
+              "mean_speaker_cosine": 0.9347962401807308,
+              "mean_duration_s": 19.1825,
+              "median_front_ms": 16.10755082219839,
+              "median_s1_ms": 176.48415244184434,
+              "median_s2_ms": 36.72457602806389,
+              "median_dit_ms": 477.87124244496226,
+              "median_vocoder_ms": 76.5234692953527,
+              "median_total_ms": 790.4793838970363,
+              "median_rtf": 0.04115125501680682
+            },
+            "recorded-longer": {
+              "deletions": 17,
+              "substitutions": 57,
+              "insertions": 46,
+              "requests": 30,
+              "target_phones": 1614,
+              "per": 0.07434944237918216,
+              "mean_speaker_cosine": 0.9319147050380707,
+              "mean_duration_s": 3.8360000000000003,
+              "median_front_ms": 2.9793784487992525,
+              "median_s1_ms": 22.65076618641615,
+              "median_s2_ms": 33.9312213473022,
+              "median_dit_ms": 96.15326626226306,
+              "median_vocoder_ms": 15.572678297758102,
+              "median_total_ms": 172.25899593904614,
+              "median_rtf": 0.048387356946127016
+            },
+            "recorded-medium": {
+              "deletions": 18,
+              "substitutions": 70,
+              "insertions": 23,
+              "requests": 30,
+              "target_phones": 1140,
+              "per": 0.09736842105263158,
+              "mean_speaker_cosine": 0.9308404366175334,
+              "mean_duration_s": 2.868,
+              "median_front_ms": 2.3411998990923166,
+              "median_s1_ms": 21.159023512154818,
+              "median_s2_ms": 33.55350694619119,
+              "median_dit_ms": 87.58741966448724,
+              "median_vocoder_ms": 14.923803973942995,
+              "median_total_ms": 165.41894152760506,
+              "median_rtf": 0.05481862067543448
+            },
+            "recorded-short": {
+              "deletions": 24,
+              "substitutions": 36,
+              "insertions": 7,
+              "requests": 30,
+              "target_phones": 672,
+              "per": 0.09970238095238096,
+              "mean_speaker_cosine": 0.8933635652065277,
+              "mean_duration_s": 1.84,
+              "median_front_ms": 1.6952010337263346,
+              "median_s1_ms": 21.19366335682571,
+              "median_s2_ms": 33.31442759372294,
+              "median_dit_ms": 87.89381082169712,
+              "median_vocoder_ms": 14.913645340129733,
+              "median_total_ms": 163.4026130195707,
+              "median_rtf": 0.08049268914685356
+            }
+          },
+          "seed": {
+            "875": {
+              "deletions": 59,
+              "substitutions": 161,
+              "insertions": 79,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.058742632612966604,
+              "mean_speaker_cosine": 0.9233646405779797,
+              "mean_duration_s": 8.529565217391305,
+              "median_front_ms": 2.830744022503495,
+              "median_s1_ms": 23.353865602985024,
+              "median_s2_ms": 45.193447498604655,
+              "median_dit_ms": 96.24309442006052,
+              "median_vocoder_ms": 15.545152593404055,
+              "median_total_ms": 190.90071669779718,
+              "median_rtf": 0.05159057166063749
+            },
+            "876": {
+              "deletions": 69,
+              "substitutions": 165,
+              "insertions": 78,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.06129666011787819,
+              "mean_speaker_cosine": 0.9253677285235861,
+              "mean_duration_s": 8.529565217391305,
+              "median_front_ms": 2.7063456363976,
+              "median_s1_ms": 23.16105365753174,
+              "median_s2_ms": 33.469023648649454,
+              "median_dit_ms": 96.21799504384398,
+              "median_vocoder_ms": 15.559134306386113,
+              "median_total_ms": 171.315100742504,
+              "median_rtf": 0.04703048428333759
+            },
+            "877": {
+              "deletions": 69,
+              "substitutions": 164,
+              "insertions": 74,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.06031434184675835,
+              "mean_speaker_cosine": 0.9241759077362393,
+              "mean_duration_s": 8.529565217391305,
+              "median_front_ms": 2.705170074477792,
+              "median_s1_ms": 23.242729948833585,
+              "median_s2_ms": 33.633110811933875,
+              "median_dit_ms": 96.27647837623954,
+              "median_vocoder_ms": 15.560708241537213,
+              "median_total_ms": 171.5856660157442,
+              "median_rtf": 0.04699012911865087
+            }
+          }
+        },
+        "oracle": {
+          "all": {
+            "deletions": 226,
+            "substitutions": 51,
+            "insertions": 20,
+            "requests": 7,
+            "target_phones": 1720,
+            "per": 0.17267441860465116,
+            "mean_speaker_cosine": 0.9378007139478411,
+            "mean_duration_s": 19.257142857142856,
+            "median_front_ms": 16.391696874052286,
+            "median_s1_ms": 0.0,
+            "median_s2_ms": 57.75056825950742,
+            "median_dit_ms": 382.6010739430785,
+            "median_vocoder_ms": 64.70249034464359,
+            "median_total_ms": 520.1510698534548,
+            "median_rtf": 0.02962135933106235
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 1,
+              "substitutions": 32,
+              "insertions": 17,
+              "requests": 4,
+              "target_phones": 982,
+              "per": 0.05091649694501019,
+              "mean_speaker_cosine": 0.9245940148830414,
+              "mean_duration_s": 17.92,
+              "median_front_ms": 16.05075830593705,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 49.25018106587231,
+              "median_dit_ms": 380.7481888215989,
+              "median_vocoder_ms": 64.53751283697784,
+              "median_total_ms": 511.6956632118672,
+              "median_rtf": 0.02883171378223049
+            },
+            "ri05": {
+              "deletions": 225,
+              "substitutions": 19,
+              "insertions": 3,
+              "requests": 3,
+              "target_phones": 738,
+              "per": 0.3346883468834688,
+              "mean_speaker_cosine": 0.9554096460342407,
+              "mean_duration_s": 21.04,
+              "median_front_ms": 17.91083300486207,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 67.20197014510632,
+              "median_dit_ms": 571.857447270304,
+              "median_vocoder_ms": 91.29146300256252,
+              "median_total_ms": 748.7357486970723,
+              "median_rtf": 0.03511893755614785
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 226,
+              "substitutions": 51,
+              "insertions": 20,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.17267441860465116,
+              "mean_speaker_cosine": 0.9378007139478411,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 16.391696874052286,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 57.75056825950742,
+              "median_dit_ms": 382.6010739430785,
+              "median_vocoder_ms": 64.70249034464359,
+              "median_total_ms": 520.1510698534548,
+              "median_rtf": 0.02962135933106235
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 226,
+              "substitutions": 51,
+              "insertions": 20,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.17267441860465116,
+              "mean_speaker_cosine": 0.9378007139478411,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 16.391696874052286,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 57.75056825950742,
+              "median_dit_ms": 382.6010739430785,
+              "median_vocoder_ms": 64.70249034464359,
+              "median_total_ms": 520.1510698534548,
+              "median_rtf": 0.02962135933106235
+            }
+          }
+        },
+        "warp": {
+          "all": {
+            "deletions": 25,
+            "substitutions": 67,
+            "insertions": 37,
+            "requests": 7,
+            "target_phones": 1720,
+            "per": 0.075,
+            "mean_speaker_cosine": 0.9342598744801113,
+            "mean_duration_s": 19.257142857142856,
+            "median_front_ms": 15.90919541195035,
+            "median_s1_ms": 0.0,
+            "median_s2_ms": 30.707189347594976,
+            "median_dit_ms": 386.575223878026,
+            "median_vocoder_ms": 64.60305582731962,
+            "median_total_ms": 497.7182913571596,
+            "median_rtf": 0.028261614993248706
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 9,
+              "substitutions": 40,
+              "insertions": 26,
+              "requests": 4,
+              "target_phones": 982,
+              "per": 0.07637474541751528,
+              "mean_speaker_cosine": 0.9198281168937683,
+              "mean_duration_s": 17.92,
+              "median_front_ms": 15.858425293117762,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.58113786391914,
+              "median_dit_ms": 385.01090952195227,
+              "median_vocoder_ms": 64.5156754180789,
+              "median_total_ms": 496.4340082369745,
+              "median_rtf": 0.0279863714709297
+            },
+            "ri05": {
+              "deletions": 16,
+              "substitutions": 27,
+              "insertions": 11,
+              "requests": 3,
+              "target_phones": 738,
+              "per": 0.07317073170731707,
+              "mean_speaker_cosine": 0.9535022179285685,
+              "mean_duration_s": 21.04,
+              "median_front_ms": 16.432813834398985,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 38.41347014531493,
+              "median_dit_ms": 572.6123349741101,
+              "median_vocoder_ms": 91.25364804640412,
+              "median_total_ms": 719.7896451689303,
+              "median_rtf": 0.03247412034697617
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 25,
+              "substitutions": 67,
+              "insertions": 37,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.075,
+              "mean_speaker_cosine": 0.9342598744801113,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 15.90919541195035,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.707189347594976,
+              "median_dit_ms": 386.575223878026,
+              "median_vocoder_ms": 64.60305582731962,
+              "median_total_ms": 497.7182913571596,
+              "median_rtf": 0.028261614993248706
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 25,
+              "substitutions": 67,
+              "insertions": 37,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.075,
+              "mean_speaker_cosine": 0.9342598744801113,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 15.90919541195035,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.707189347594976,
+              "median_dit_ms": 386.575223878026,
+              "median_vocoder_ms": 64.60305582731962,
+              "median_total_ms": 497.7182913571596,
+              "median_rtf": 0.028261614993248706
+            }
+          }
+        }
+      },
+      "current": {
+        "natural": {
+          "all": {
+            "deletions": 894,
+            "substitutions": 1223,
+            "insertions": 349,
+            "requests": 138,
+            "target_phones": 15270,
+            "per": 0.16149312377210215,
+            "mean_speaker_cosine": 0.9237829347451528,
+            "mean_duration_s": 8.347826086956522,
+            "median_front_ms": 2.8244873974472284,
+            "median_s1_ms": 23.730930406600237,
+            "median_s2_ms": 36.96387563832104,
+            "median_dit_ms": 98.21352758444846,
+            "median_vocoder_ms": 16.115598380565643,
+            "median_total_ms": 196.47739874199033,
+            "median_rtf": 0.05597918568287438
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 507,
+              "substitutions": 644,
+              "insertions": 179,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.1741977734119188,
+              "mean_speaker_cosine": 0.9245182293048804,
+              "mean_duration_s": 8.502608695652174,
+              "median_front_ms": 2.8598401695489883,
+              "median_s1_ms": 23.778242990374565,
+              "median_s2_ms": 36.70426597818732,
+              "median_dit_ms": 98.64956699311733,
+              "median_vocoder_ms": 16.231799963861704,
+              "median_total_ms": 193.35091765969992,
+              "median_rtf": 0.0554845873207514
+            },
+            "ri05": {
+              "deletions": 387,
+              "substitutions": 579,
+              "insertions": 170,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.14878847413228552,
+              "mean_speaker_cosine": 0.9230476401854253,
+              "mean_duration_s": 8.19304347826087,
+              "median_front_ms": 2.778423950076103,
+              "median_s1_ms": 23.277904838323593,
+              "median_s2_ms": 36.96860000491142,
+              "median_dit_ms": 96.51472698897123,
+              "median_vocoder_ms": 15.609972644597292,
+              "median_total_ms": 197.36893195658922,
+              "median_rtf": 0.05639730324650085
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 719,
+              "substitutions": 904,
+              "insertions": 291,
+              "requests": 48,
+              "target_phones": 11844,
+              "per": 0.16160081053698075,
+              "mean_speaker_cosine": 0.935950101663669,
+              "mean_duration_s": 18.7825,
+              "median_front_ms": 16.027063131332397,
+              "median_s1_ms": 185.70127640850842,
+              "median_s2_ms": 39.146750001236796,
+              "median_dit_ms": 485.06547743454576,
+              "median_vocoder_ms": 76.70737989246845,
+              "median_total_ms": 811.9236920028925,
+              "median_rtf": 0.04328081496194022
+            },
+            "recorded-longer": {
+              "deletions": 83,
+              "substitutions": 180,
+              "insertions": 34,
+              "requests": 30,
+              "target_phones": 1614,
+              "per": 0.18401486988847585,
+              "mean_speaker_cosine": 0.9295271833737692,
+              "mean_duration_s": 3.736,
+              "median_front_ms": 2.969763707369566,
+              "median_s1_ms": 23.467048071324825,
+              "median_s2_ms": 34.475801046937704,
+              "median_dit_ms": 97.70964342169464,
+              "median_vocoder_ms": 15.927287982776761,
+              "median_total_ms": 176.55498860403895,
+              "median_rtf": 0.054231115737585
+            },
+            "recorded-medium": {
+              "deletions": 54,
+              "substitutions": 84,
+              "insertions": 15,
+              "requests": 30,
+              "target_phones": 1140,
+              "per": 0.13421052631578947,
+              "mean_speaker_cosine": 0.9213991582393646,
+              "mean_duration_s": 2.82,
+              "median_front_ms": 2.4160081520676613,
+              "median_s1_ms": 23.2689855620265,
+              "median_s2_ms": 34.25136604346335,
+              "median_dit_ms": 97.23939909599721,
+              "median_vocoder_ms": 15.79395099543035,
+              "median_total_ms": 173.78698685206473,
+              "median_rtf": 0.06477392927367467
+            },
+            "recorded-short": {
+              "deletions": 38,
+              "substitutions": 55,
+              "insertions": 9,
+              "requests": 30,
+              "target_phones": 672,
+              "per": 0.15178571428571427,
+              "mean_speaker_cosine": 0.9009549955526988,
+              "mean_duration_s": 1.792,
+              "median_front_ms": 1.8496171105653048,
+              "median_s1_ms": 23.49639101885259,
+              "median_s2_ms": 34.19277537614107,
+              "median_dit_ms": 96.83769941329956,
+              "median_vocoder_ms": 15.675786649808288,
+              "median_total_ms": 173.78637939691544,
+              "median_rtf": 0.09292800940254889
+            }
+          },
+          "seed": {
+            "875": {
+              "deletions": 291,
+              "substitutions": 404,
+              "insertions": 118,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.15972495088408645,
+              "mean_speaker_cosine": 0.9227357934350553,
+              "mean_duration_s": 8.347826086956522,
+              "median_front_ms": 2.868994604796171,
+              "median_s1_ms": 26.061550248414278,
+              "median_s2_ms": 58.2190181594342,
+              "median_dit_ms": 98.20787352509797,
+              "median_vocoder_ms": 16.08178880997002,
+              "median_total_ms": 199.08713130280375,
+              "median_rtf": 0.06443768081505998
+            },
+            "876": {
+              "deletions": 304,
+              "substitutions": 417,
+              "insertions": 123,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.16581532416502948,
+              "mean_speaker_cosine": 0.9243373197057972,
+              "mean_duration_s": 8.347826086956522,
+              "median_front_ms": 2.8326555620878935,
+              "median_s1_ms": 23.56587490066886,
+              "median_s2_ms": 34.406695514917374,
+              "median_dit_ms": 98.19305152632296,
+              "median_vocoder_ms": 16.091300873085856,
+              "median_total_ms": 174.5777134783566,
+              "median_rtf": 0.055029092435948716
+            },
+            "877": {
+              "deletions": 299,
+              "substitutions": 402,
+              "insertions": 108,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.15893909626719058,
+              "mean_speaker_cosine": 0.9242756910946058,
+              "mean_duration_s": 8.347826086956522,
+              "median_front_ms": 2.768266014754772,
+              "median_s1_ms": 23.531667655333877,
+              "median_s2_ms": 34.33166164904833,
+              "median_dit_ms": 98.35525299422443,
+              "median_vocoder_ms": 16.17562025785446,
+              "median_total_ms": 174.8659424483776,
+              "median_rtf": 0.055288903892842196
+            }
+          }
+        }
+      },
+      "d": {
+        "natural": {
+          "all": {
+            "deletions": 129,
+            "substitutions": 443,
+            "insertions": 217,
+            "requests": 138,
+            "target_phones": 15270,
+            "per": 0.05166994106090373,
+            "mean_speaker_cosine": 0.9236350141573644,
+            "mean_duration_s": 8.424347826086956,
+            "median_front_ms": 2.787036122754216,
+            "median_s1_ms": 23.167873034253716,
+            "median_s2_ms": 33.62696920521557,
+            "median_dit_ms": 96.35308594442904,
+            "median_vocoder_ms": 15.571036608889699,
+            "median_total_ms": 171.9413127284497,
+            "median_rtf": 0.04613490936999487
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 45,
+              "substitutions": 239,
+              "insertions": 140,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.055533726260641784,
+              "mean_speaker_cosine": 0.9177927625352058,
+              "mean_duration_s": 8.565217391304348,
+              "median_front_ms": 2.955090254545212,
+              "median_s1_ms": 19.136250019073486,
+              "median_s2_ms": 28.239763341844082,
+              "median_dit_ms": 79.66439612209797,
+              "median_vocoder_ms": 14.493111986666918,
+              "median_total_ms": 144.5734929293394,
+              "median_rtf": 0.04321083443511914
+            },
+            "ri05": {
+              "deletions": 84,
+              "substitutions": 204,
+              "insertions": 77,
+              "requests": 69,
+              "target_phones": 7635,
+              "per": 0.04780615586116568,
+              "mean_speaker_cosine": 0.9294772657795228,
+              "mean_duration_s": 8.283478260869565,
+              "median_front_ms": 2.7614179998636246,
+              "median_s1_ms": 23.310419637709856,
+              "median_s2_ms": 34.1144478879869,
+              "median_dit_ms": 96.58328490331769,
+              "median_vocoder_ms": 15.62607940286398,
+              "median_total_ms": 172.68413305282593,
+              "median_rtf": 0.05299624840349511
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 70,
+              "substitutions": 291,
+              "insertions": 182,
+              "requests": 48,
+              "target_phones": 11844,
+              "per": 0.04584599797365755,
+              "mean_speaker_cosine": 0.933890376240015,
+              "mean_duration_s": 18.9125,
+              "median_front_ms": 15.845607500523329,
+              "median_s1_ms": 157.4778559152037,
+              "median_s2_ms": 36.67358891107142,
+              "median_dit_ms": 436.3028227817267,
+              "median_vocoder_ms": 76.41957071609795,
+              "median_total_ms": 728.1300444155931,
+              "median_rtf": 0.03804515486399555
+            },
+            "recorded-longer": {
+              "deletions": 12,
+              "substitutions": 57,
+              "insertions": 20,
+              "requests": 30,
+              "target_phones": 1614,
+              "per": 0.05514250309789343,
+              "mean_speaker_cosine": 0.9279546936353048,
+              "mean_duration_s": 3.808,
+              "median_front_ms": 3.06321051903069,
+              "median_s1_ms": 21.172865526750684,
+              "median_s2_ms": 33.60696695744991,
+              "median_dit_ms": 96.35308594442904,
+              "median_vocoder_ms": 15.564199537038803,
+              "median_total_ms": 171.81750503368676,
+              "median_rtf": 0.045765359561513876
+            },
+            "recorded-medium": {
+              "deletions": 21,
+              "substitutions": 64,
+              "insertions": 6,
+              "requests": 30,
+              "target_phones": 1140,
+              "per": 0.07982456140350877,
+              "mean_speaker_cosine": 0.9320410350958507,
+              "mean_duration_s": 2.864,
+              "median_front_ms": 2.3380520287901163,
+              "median_s1_ms": 21.071473602205515,
+              "median_s2_ms": 33.41463906690478,
+              "median_dit_ms": 87.92216144502163,
+              "median_vocoder_ms": 14.978340361267328,
+              "median_total_ms": 164.92638713680208,
+              "median_rtf": 0.05553473411055165
+            },
+            "recorded-short": {
+              "deletions": 26,
+              "substitutions": 31,
+              "insertions": 9,
+              "requests": 30,
+              "target_phones": 672,
+              "per": 0.09821428571428571,
+              "mean_speaker_cosine": 0.8945007344086965,
+              "mean_duration_s": 1.82,
+              "median_front_ms": 1.6801226884126663,
+              "median_s1_ms": 22.076753433793783,
+              "median_s2_ms": 33.381918678060174,
+              "median_dit_ms": 88.85085699148476,
+              "median_vocoder_ms": 15.024981228634715,
+              "median_total_ms": 164.7505178116262,
+              "median_rtf": 0.0818525962621117
+            }
+          },
+          "seed": {
+            "875": {
+              "deletions": 28,
+              "substitutions": 127,
+              "insertions": 62,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.04263261296660118,
+              "mean_speaker_cosine": 0.9224809913531594,
+              "mean_duration_s": 8.424347826086956,
+              "median_front_ms": 2.7725405525416136,
+              "median_s1_ms": 23.1666115578264,
+              "median_s2_ms": 34.02730473317206,
+              "median_dit_ms": 96.28849290311337,
+              "median_vocoder_ms": 15.585505170747638,
+              "median_total_ms": 185.75853388756514,
+              "median_rtf": 0.04787362511192837
+            },
+            "876": {
+              "deletions": 43,
+              "substitutions": 151,
+              "insertions": 69,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.05166994106090373,
+              "mean_speaker_cosine": 0.9247484531091608,
+              "mean_duration_s": 8.424347826086956,
+              "median_front_ms": 2.858254127204418,
+              "median_s1_ms": 23.17807637155056,
+              "median_s2_ms": 33.61339611001313,
+              "median_dit_ms": 96.3997389189899,
+              "median_vocoder_ms": 15.570231014862657,
+              "median_total_ms": 171.47793690674007,
+              "median_rtf": 0.04581851140375559
+            },
+            "877": {
+              "deletions": 58,
+              "substitutions": 165,
+              "insertions": 86,
+              "requests": 46,
+              "target_phones": 5090,
+              "per": 0.060707269155206287,
+              "mean_speaker_cosine": 0.923675598009773,
+              "mean_duration_s": 8.424347826086956,
+              "median_front_ms": 2.8254720382392406,
+              "median_s1_ms": 23.15287129022181,
+              "median_s2_ms": 33.39467407204211,
+              "median_dit_ms": 96.35163797065616,
+              "median_vocoder_ms": 15.569383976981044,
+              "median_total_ms": 171.18743667379022,
+              "median_rtf": 0.04593137995218079
+            }
+          }
+        },
+        "oracle": {
+          "all": {
+            "deletions": 256,
+            "substitutions": 47,
+            "insertions": 25,
+            "requests": 7,
+            "target_phones": 1720,
+            "per": 0.19069767441860466,
+            "mean_speaker_cosine": 0.9371018494878497,
+            "mean_duration_s": 19.257142857142856,
+            "median_front_ms": 16.05912484228611,
+            "median_s1_ms": 0.0,
+            "median_s2_ms": 30.723920091986656,
+            "median_dit_ms": 380.1553058438003,
+            "median_vocoder_ms": 64.62977407500148,
+            "median_total_ms": 493.56801994144917,
+            "median_rtf": 0.027354175160456046
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 9,
+              "substitutions": 32,
+              "insertions": 20,
+              "requests": 4,
+              "target_phones": 982,
+              "per": 0.062118126272912425,
+              "mean_speaker_cosine": 0.9220955222845078,
+              "mean_duration_s": 17.92,
+              "median_front_ms": 15.977889997884631,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.513077974319458,
+              "median_dit_ms": 379.6737538650632,
+              "median_vocoder_ms": 64.55286825075746,
+              "median_total_ms": 491.3727946113795,
+              "median_rtf": 0.027640361117821463
+            },
+            "ri05": {
+              "deletions": 247,
+              "substitutions": 15,
+              "insertions": 5,
+              "requests": 3,
+              "target_phones": 738,
+              "per": 0.3617886178861789,
+              "mean_speaker_cosine": 0.9571102857589722,
+              "mean_duration_s": 21.04,
+              "median_front_ms": 16.624136362224817,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 32.80726773664355,
+              "median_dit_ms": 451.35187404230237,
+              "median_vocoder_ms": 77.38102180883288,
+              "median_total_ms": 577.973794657737,
+              "median_rtf": 0.027109465040231567
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 256,
+              "substitutions": 47,
+              "insertions": 25,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.19069767441860466,
+              "mean_speaker_cosine": 0.9371018494878497,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 16.05912484228611,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.723920091986656,
+              "median_dit_ms": 380.1553058438003,
+              "median_vocoder_ms": 64.62977407500148,
+              "median_total_ms": 493.56801994144917,
+              "median_rtf": 0.027354175160456046
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 256,
+              "substitutions": 47,
+              "insertions": 25,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.19069767441860466,
+              "mean_speaker_cosine": 0.9371018494878497,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 16.05912484228611,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.723920091986656,
+              "median_dit_ms": 380.1553058438003,
+              "median_vocoder_ms": 64.62977407500148,
+              "median_total_ms": 493.56801994144917,
+              "median_rtf": 0.027354175160456046
+            }
+          }
+        },
+        "warp": {
+          "all": {
+            "deletions": 241,
+            "substitutions": 49,
+            "insertions": 34,
+            "requests": 7,
+            "target_phones": 1720,
+            "per": 0.1883720930232558,
+            "mean_speaker_cosine": 0.9359158277511597,
+            "mean_duration_s": 19.257142857142856,
+            "median_front_ms": 15.93982707709074,
+            "median_s1_ms": 0.0,
+            "median_s2_ms": 31.15067072212696,
+            "median_dit_ms": 381.8478109315038,
+            "median_vocoder_ms": 66.17294391617179,
+            "median_total_ms": 495.4056036658585,
+            "median_rtf": 0.027027100457427202
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 14,
+              "substitutions": 34,
+              "insertions": 30,
+              "requests": 4,
+              "target_phones": 982,
+              "per": 0.07942973523421588,
+              "mean_speaker_cosine": 0.9216011762619019,
+              "mean_duration_s": 17.92,
+              "median_front_ms": 16.009871615096927,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 30.89448157697916,
+              "median_dit_ms": 381.24118628911674,
+              "median_vocoder_ms": 64.56552213057876,
+              "median_total_ms": 492.9523295722902,
+              "median_rtf": 0.027845473608171432
+            },
+            "ri05": {
+              "deletions": 227,
+              "substitutions": 15,
+              "insertions": 4,
+              "requests": 3,
+              "target_phones": 738,
+              "per": 0.3333333333333333,
+              "mean_speaker_cosine": 0.9550020297368368,
+              "mean_duration_s": 21.04,
+              "median_front_ms": 15.523632988333702,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 32.14824665337801,
+              "median_dit_ms": 448.8647463731468,
+              "median_vocoder_ms": 78.11419758945704,
+              "median_total_ms": 576.217781752348,
+              "median_rtf": 0.025910450985127773
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 241,
+              "substitutions": 49,
+              "insertions": 34,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.1883720930232558,
+              "mean_speaker_cosine": 0.9359158277511597,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 15.93982707709074,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 31.15067072212696,
+              "median_dit_ms": 381.8478109315038,
+              "median_vocoder_ms": 66.17294391617179,
+              "median_total_ms": 495.4056036658585,
+              "median_rtf": 0.027027100457427202
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 241,
+              "substitutions": 49,
+              "insertions": 34,
+              "requests": 7,
+              "target_phones": 1720,
+              "per": 0.1883720930232558,
+              "mean_speaker_cosine": 0.9359158277511597,
+              "mean_duration_s": 19.257142857142856,
+              "median_front_ms": 15.93982707709074,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 31.15067072212696,
+              "median_dit_ms": 381.8478109315038,
+              "median_vocoder_ms": 66.17294391617179,
+              "median_total_ms": 495.4056036658585,
+              "median_rtf": 0.027027100457427202
+            }
+          }
+        }
+      },
+      "teacher": {
+        "teacher": {
+          "all": {
+            "deletions": 23,
+            "substitutions": 116,
+            "insertions": 47,
+            "requests": 42,
+            "target_phones": 4105,
+            "per": 0.04531059683313033,
+            "mean_speaker_cosine": 0.929909212248666,
+            "mean_duration_s": 7.402857142857143,
+            "median_front_ms": 2.6996401138603687,
+            "median_s1_ms": 0.0,
+            "median_s2_ms": 51.07408086769283,
+            "median_dit_ms": 77.836187556386,
+            "median_vocoder_ms": 14.322093222290277,
+            "median_total_ms": 144.97016416862607,
+            "median_rtf": 0.04359406636412757
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 13,
+              "substitutions": 68,
+              "insertions": 30,
+              "requests": 23,
+              "target_phones": 2545,
+              "per": 0.04361493123772102,
+              "mean_speaker_cosine": 0.9340042160904926,
+              "mean_duration_s": 8.010434782608696,
+              "median_front_ms": 2.976581919938326,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 44.94282556697726,
+              "median_dit_ms": 78.17511633038521,
+              "median_vocoder_ms": 13.538407161831856,
+              "median_total_ms": 139.38768487423658,
+              "median_rtf": 0.03896667971275747
+            },
+            "ri05": {
+              "deletions": 10,
+              "substitutions": 48,
+              "insertions": 17,
+              "requests": 19,
+              "target_phones": 1560,
+              "per": 0.04807692307692308,
+              "mean_speaker_cosine": 0.9249521023348758,
+              "mean_duration_s": 6.667368421052632,
+              "median_front_ms": 2.5491262786090374,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 52.78819426894188,
+              "median_dit_ms": 76.83289283886552,
+              "median_vocoder_ms": 14.383180998265743,
+              "median_total_ms": 146.0652300156653,
+              "median_rtf": 0.04766263821358351
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 8,
+              "substitutions": 68,
+              "insertions": 37,
+              "requests": 12,
+              "target_phones": 2963,
+              "per": 0.03813702328720891,
+              "mean_speaker_cosine": 0.938451295097669,
+              "mean_duration_s": 18.736666666666668,
+              "median_front_ms": 16.386789735406637,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 57.586306473240256,
+              "median_dit_ms": 386.11559150740504,
+              "median_vocoder_ms": 64.81914804317057,
+              "median_total_ms": 523.2331876177341,
+              "median_rtf": 0.02897094688153936
+            },
+            "recorded-longer": {
+              "deletions": 3,
+              "substitutions": 20,
+              "insertions": 2,
+              "requests": 10,
+              "target_phones": 538,
+              "per": 0.046468401486988845,
+              "mean_speaker_cosine": 0.9384291231632232,
+              "mean_duration_s": 3.716,
+              "median_front_ms": 3.016120521351695,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 48.91155753284693,
+              "median_dit_ms": 77.53274333663285,
+              "median_vocoder_ms": 13.954509515315294,
+              "median_total_ms": 143.23477214202285,
+              "median_rtf": 0.03890690767761082
+            },
+            "recorded-medium": {
+              "deletions": 5,
+              "substitutions": 21,
+              "insertions": 7,
+              "requests": 10,
+              "target_phones": 380,
+              "per": 0.0868421052631579,
+              "mean_speaker_cosine": 0.9284536242485046,
+              "mean_duration_s": 3.076,
+              "median_front_ms": 2.3319758474826813,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 48.3491460327059,
+              "median_dit_ms": 77.63569639064372,
+              "median_vocoder_ms": 13.470342149958014,
+              "median_total_ms": 144.3271664902568,
+              "median_rtf": 0.049723791296795765
+            },
+            "recorded-short": {
+              "deletions": 7,
+              "substitutions": 7,
+              "insertions": 1,
+              "requests": 10,
+              "target_phones": 224,
+              "per": 0.06696428571428571,
+              "mean_speaker_cosine": 0.9125943899154663,
+              "mean_duration_s": 1.816,
+              "median_front_ms": 1.7604660242795944,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 47.815319849178195,
+              "median_dit_ms": 76.95483369752765,
+              "median_vocoder_ms": 13.442389899864793,
+              "median_total_ms": 140.2144969906658,
+              "median_rtf": 0.07351095035454633
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 23,
+              "substitutions": 116,
+              "insertions": 47,
+              "requests": 42,
+              "target_phones": 4105,
+              "per": 0.04531059683313033,
+              "mean_speaker_cosine": 0.929909212248666,
+              "mean_duration_s": 7.402857142857143,
+              "median_front_ms": 2.6996401138603687,
+              "median_s1_ms": 0.0,
+              "median_s2_ms": 51.07408086769283,
+              "median_dit_ms": 77.836187556386,
+              "median_vocoder_ms": 14.322093222290277,
+              "median_total_ms": 144.97016416862607,
+              "median_rtf": 0.04359406636412757
+            }
+          }
+        }
+      }
+    },
+    "rk3588": {
+      "c": {
+        "natural": {
+          "all": {
+            "deletions": 17,
+            "substitutions": 48,
+            "insertions": 10,
+            "requests": 8,
+            "target_phones": 1114,
+            "per": 0.06732495511669659,
+            "mean_speaker_cosine": 0.9259429275989532,
+            "mean_duration_s": 10.895,
+            "median_front_ms": 11.74066448584199,
+            "median_s1_ms": 133.04434006568044,
+            "median_s2_ms": 1089.9316310533322,
+            "median_dit_ms": 4756.205720943399,
+            "median_vocoder_ms": 1499.3267399840988,
+            "median_total_ms": 7480.278667469975,
+            "median_rtf": 0.7915670715656613
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 8,
+              "substitutions": 27,
+              "insertions": 8,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.07719928186714542,
+              "mean_speaker_cosine": 0.930873453617096,
+              "mean_duration_s": 11.07,
+              "median_front_ms": 12.449546484276652,
+              "median_s1_ms": 122.94178904267028,
+              "median_s2_ms": 1128.0250269919634,
+              "median_dit_ms": 4792.849562480114,
+              "median_vocoder_ms": 1502.151767956093,
+              "median_total_ms": 7553.187045443337,
+              "median_rtf": 0.7915670715656613
+            },
+            "ri05": {
+              "deletions": 9,
+              "substitutions": 21,
+              "insertions": 2,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.05745062836624776,
+              "mean_speaker_cosine": 0.9210124015808105,
+              "mean_duration_s": 10.72,
+              "median_front_ms": 11.668186460155994,
+              "median_s1_ms": 136.30744203692302,
+              "median_s2_ms": 1068.4484710218385,
+              "median_dit_ms": 4748.092442983761,
+              "median_vocoder_ms": 1498.6207744805142,
+              "median_total_ms": 7469.689625489991,
+              "median_rtf": 0.7759337445152309
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 12,
+              "substitutions": 38,
+              "insertions": 9,
+              "requests": 4,
+              "target_phones": 988,
+              "per": 0.0597165991902834,
+              "mean_speaker_cosine": 0.9368369579315186,
+              "mean_duration_s": 19.44,
+              "median_front_ms": 21.628115966450423,
+              "median_s1_ms": 213.41004950227216,
+              "median_s2_ms": 1931.250759982504,
+              "median_dit_ms": 7954.323192068841,
+              "median_vocoder_ms": 2750.814461905975,
+              "median_total_ms": 12873.896218428854,
+              "median_rtf": 0.6697065859143481
+            },
+            "recorded-medium": {
+              "deletions": 2,
+              "substitutions": 6,
+              "insertions": 0,
+              "requests": 2,
+              "target_phones": 82,
+              "per": 0.0975609756097561,
+              "mean_speaker_cosine": 0.9314823746681213,
+              "mean_duration_s": 2.84,
+              "median_front_ms": 3.5805749357677996,
+              "median_s1_ms": 43.31266856752336,
+              "median_s2_ms": 330.45474597020075,
+              "median_dit_ms": 1586.6335424943827,
+              "median_vocoder_ms": 500.02392899477854,
+              "median_total_ms": 2464.005460962653,
+              "median_rtf": 0.8677271760236528
+            },
+            "recorded-short": {
+              "deletions": 3,
+              "substitutions": 4,
+              "insertions": 1,
+              "requests": 2,
+              "target_phones": 44,
+              "per": 0.18181818181818182,
+              "mean_speaker_cosine": 0.8986154198646545,
+              "mean_duration_s": 1.8599999999999999,
+              "median_front_ms": 2.501867478713393,
+              "median_s1_ms": 32.879956997931004,
+              "median_s2_ms": 240.64753449056298,
+              "median_dit_ms": 1589.408403960988,
+              "median_vocoder_ms": 500.92224549734965,
+              "median_total_ms": 2366.360008425545,
+              "median_rtf": 1.2723649389863652
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 17,
+              "substitutions": 48,
+              "insertions": 10,
+              "requests": 8,
+              "target_phones": 1114,
+              "per": 0.06732495511669659,
+              "mean_speaker_cosine": 0.9259429275989532,
+              "mean_duration_s": 10.895,
+              "median_front_ms": 11.74066448584199,
+              "median_s1_ms": 133.04434006568044,
+              "median_s2_ms": 1089.9316310533322,
+              "median_dit_ms": 4756.205720943399,
+              "median_vocoder_ms": 1499.3267399840988,
+              "median_total_ms": 7480.278667469975,
+              "median_rtf": 0.7915670715656613
+            }
+          }
+        }
+      },
+      "current": {
+        "natural": {
+          "all": {
+            "deletions": 62,
+            "substitutions": 84,
+            "insertions": 26,
+            "requests": 8,
+            "target_phones": 1114,
+            "per": 0.15439856373429084,
+            "mean_speaker_cosine": 0.9243599623441696,
+            "mean_duration_s": 10.645,
+            "median_front_ms": 73.62644700333476,
+            "median_s1_ms": 126.90954352729023,
+            "median_s2_ms": 1054.6469295513816,
+            "median_dit_ms": 4754.670855472796,
+            "median_vocoder_ms": 1500.5794229800813,
+            "median_total_ms": 7570.821010449436,
+            "median_rtf": 0.7968339615176773
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 36,
+              "substitutions": 38,
+              "insertions": 17,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.16337522441651706,
+              "mean_speaker_cosine": 0.9259939640760422,
+              "mean_duration_s": 10.83,
+              "median_front_ms": 92.95117051806301,
+              "median_s1_ms": 121.66562653146684,
+              "median_s2_ms": 1093.6567245516926,
+              "median_dit_ms": 4786.887137976009,
+              "median_vocoder_ms": 1504.0805210010149,
+              "median_total_ms": 7676.996379508637,
+              "median_rtf": 0.7816043107430524
+            },
+            "ri05": {
+              "deletions": 26,
+              "substitutions": 46,
+              "insertions": 9,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.14542190305206462,
+              "mean_speaker_cosine": 0.9227259606122971,
+              "mean_duration_s": 10.46,
+              "median_front_ms": 73.19537195144221,
+              "median_s1_ms": 129.1354995337315,
+              "median_s2_ms": 1037.7173254964873,
+              "median_dit_ms": 4746.483787486795,
+              "median_vocoder_ms": 1498.7345220288262,
+              "median_total_ms": 7560.753020923585,
+              "median_rtf": 0.8058551703799468
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 55,
+              "substitutions": 73,
+              "insertions": 26,
+              "requests": 4,
+              "target_phones": 988,
+              "per": 0.15587044534412955,
+              "mean_speaker_cosine": 0.9339505136013031,
+              "mean_duration_s": 19.0,
+              "median_front_ms": 258.1708144862205,
+              "median_s1_ms": 198.02056049229577,
+              "median_s2_ms": 1882.544260006398,
+              "median_dit_ms": 7943.868751986884,
+              "median_vocoder_ms": 2504.7242435393855,
+              "median_total_ms": 12925.617763015907,
+              "median_rtf": 0.6774994884703256
+            },
+            "recorded-medium": {
+              "deletions": 2,
+              "substitutions": 9,
+              "insertions": 0,
+              "requests": 2,
+              "target_phones": 82,
+              "per": 0.13414634146341464,
+              "mean_speaker_cosine": 0.9319517910480499,
+              "mean_duration_s": 2.8,
+              "median_front_ms": 12.517503986600786,
+              "median_s1_ms": 44.21710851602256,
+              "median_s2_ms": 325.096788990777,
+              "median_dit_ms": 1588.7905210256577,
+              "median_vocoder_ms": 501.93343294085935,
+              "median_total_ms": 2472.5553554599173,
+              "median_rtf": 0.8831843585051458
+            },
+            "recorded-short": {
+              "deletions": 5,
+              "substitutions": 2,
+              "insertions": 0,
+              "requests": 2,
+              "target_phones": 44,
+              "per": 0.1590909090909091,
+              "mean_speaker_cosine": 0.8975870311260223,
+              "mean_duration_s": 1.78,
+              "median_front_ms": 2.4859714321792126,
+              "median_s1_ms": 56.35384959168732,
+              "median_s2_ms": 206.33027196163312,
+              "median_dit_ms": 1588.932560000103,
+              "median_vocoder_ms": 500.1112815225497,
+              "median_total_ms": 2354.2139345081523,
+              "median_rtf": 1.322724053091893
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 62,
+              "substitutions": 84,
+              "insertions": 26,
+              "requests": 8,
+              "target_phones": 1114,
+              "per": 0.15439856373429084,
+              "mean_speaker_cosine": 0.9243599623441696,
+              "mean_duration_s": 10.645,
+              "median_front_ms": 73.62644700333476,
+              "median_s1_ms": 126.90954352729023,
+              "median_s2_ms": 1054.6469295513816,
+              "median_dit_ms": 4754.670855472796,
+              "median_vocoder_ms": 1500.5794229800813,
+              "median_total_ms": 7570.821010449436,
+              "median_rtf": 0.7968339615176773
+            }
+          }
+        }
+      },
+      "d": {
+        "natural": {
+          "all": {
+            "deletions": 5,
+            "substitutions": 53,
+            "insertions": 24,
+            "requests": 8,
+            "target_phones": 1114,
+            "per": 0.07360861759425494,
+            "mean_speaker_cosine": 0.9225085824728012,
+            "mean_duration_s": 10.775,
+            "median_front_ms": 11.87949551967904,
+            "median_s1_ms": 131.32018595933914,
+            "median_s2_ms": 1086.9442945695482,
+            "median_dit_ms": 4753.222175466362,
+            "median_vocoder_ms": 1499.3370934971608,
+            "median_total_ms": 7472.166118968744,
+            "median_rtf": 0.7567621973485754
+          },
+          "reference": {
+            "jsut": {
+              "deletions": 1,
+              "substitutions": 29,
+              "insertions": 17,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.0843806104129264,
+              "mean_speaker_cosine": 0.9227300882339478,
+              "mean_duration_s": 10.95,
+              "median_front_ms": 11.849309026729316,
+              "median_s1_ms": 131.32018595933914,
+              "median_s2_ms": 1136.2864690017886,
+              "median_dit_ms": 4787.778015946969,
+              "median_vocoder_ms": 1501.2321610120125,
+              "median_total_ms": 7563.992645475082,
+              "median_rtf": 0.7514080469388749
+            },
+            "ri05": {
+              "deletions": 4,
+              "substitutions": 24,
+              "insertions": 7,
+              "requests": 4,
+              "target_phones": 557,
+              "per": 0.06283662477558348,
+              "mean_speaker_cosine": 0.9222870767116547,
+              "mean_duration_s": 10.6,
+              "median_front_ms": 12.268862512428313,
+              "median_s1_ms": 126.08020595507696,
+              "median_s2_ms": 1080.143345054239,
+              "median_dit_ms": 4745.820113050286,
+              "median_vocoder_ms": 1499.18936699396,
+              "median_total_ms": 7462.596869503614,
+              "median_rtf": 0.7650961837671708
+            }
+          },
+          "cohort": {
+            "authored-long": {
+              "deletions": 2,
+              "substitutions": 44,
+              "insertions": 22,
+              "requests": 4,
+              "target_phones": 988,
+              "per": 0.06882591093117409,
+              "mean_speaker_cosine": 0.9334817230701447,
+              "mean_duration_s": 19.18,
+              "median_front_ms": 21.707738982513547,
+              "median_s1_ms": 212.70554250804707,
+              "median_s2_ms": 1900.9864179533906,
+              "median_dit_ms": 7947.1651034546085,
+              "median_vocoder_ms": 2501.6676370287314,
+              "median_total_ms": 12590.26588400593,
+              "median_rtf": 0.6624101739621995
+            },
+            "recorded-medium": {
+              "deletions": 1,
+              "substitutions": 7,
+              "insertions": 1,
+              "requests": 2,
+              "target_phones": 82,
+              "per": 0.10975609756097561,
+              "mean_speaker_cosine": 0.932531863451004,
+              "mean_duration_s": 2.92,
+              "median_front_ms": 3.6794485058635473,
+              "median_s1_ms": 30.114719469565898,
+              "median_s2_ms": 351.6739535261877,
+              "median_dit_ms": 1588.644690462388,
+              "median_vocoder_ms": 500.5815845215693,
+              "median_total_ms": 2474.6943964855745,
+              "median_rtf": 0.8476122451857255
+            },
+            "recorded-short": {
+              "deletions": 2,
+              "substitutions": 2,
+              "insertions": 1,
+              "requests": 2,
+              "target_phones": 44,
+              "per": 0.11363636363636363,
+              "mean_speaker_cosine": 0.8905390202999115,
+              "mean_duration_s": 1.82,
+              "median_front_ms": 2.582949062343687,
+              "median_s1_ms": 47.231132979504764,
+              "median_s2_ms": 214.05155799584463,
+              "median_dit_ms": 1588.8062705053017,
+              "median_vocoder_ms": 499.98163850978017,
+              "median_total_ms": 2352.653549052775,
+              "median_rtf": 1.2927564291053188
+            }
+          },
+          "seed": {
+            "876": {
+              "deletions": 5,
+              "substitutions": 53,
+              "insertions": 24,
+              "requests": 8,
+              "target_phones": 1114,
+              "per": 0.07360861759425494,
+              "mean_speaker_cosine": 0.9225085824728012,
+              "mean_duration_s": 10.775,
+              "median_front_ms": 11.87949551967904,
+              "median_s1_ms": 131.32018595933914,
+              "median_s2_ms": 1086.9442945695482,
+              "median_dit_ms": 4753.222175466362,
+              "median_vocoder_ms": 1499.3370934971608,
+              "median_total_ms": 7472.166118968744,
+              "median_rtf": 0.7567621973485754
+            }
+          }
+        }
+      }
+    }
+  },
+  "duration_probe": {
+    "teacher": {
+      "current": {
+        "segments": 152,
+        "frames": 9352,
+        "boundary_mae_frames": 1.873207552343451,
+        "length_mae_frames": 5.190789473684211,
+        "own": 0.120295124037639,
+        "oracle": 0.2496792130025663,
+        "warp": 0.20573139435414883
+      },
+      "c": {
+        "segments": 152,
+        "frames": 9352,
+        "boundary_mae_frames": 1.7434555826294458,
+        "length_mae_frames": 5.315789473684211,
+        "own": 0.11943969204448246,
+        "oracle": 0.2857142857142857,
+        "warp": 0.24764756201881952
+      },
+      "d": {
+        "segments": 152,
+        "frames": 9352,
+        "boundary_mae_frames": 1.393289852641165,
+        "length_mae_frames": 4.776315789473684,
+        "own": 0.13857998289136014,
+        "oracle": 0.2865697177074423,
+        "warp": 0.2503207869974337
+      }
+    },
+    "recorded": {
+      "current": {
+        "segments": 30,
+        "frames": 2418,
+        "boundary_mae_frames": 2.7306442556663697,
+        "length_mae_frames": 11.066666666666666,
+        "own": 0.011993382961124897,
+        "oracle": 0.031017369727047148,
+        "warp": 0.03143093465674111
+      },
+      "c": {
+        "segments": 30,
+        "frames": 2418,
+        "boundary_mae_frames": 2.4860890728798504,
+        "length_mae_frames": 9.4,
+        "own": 0.016129032258064516,
+        "oracle": 0.053763440860215055,
+        "warp": 0.0467328370554177
+      },
+      "d": {
+        "segments": 30,
+        "frames": 2418,
+        "boundary_mae_frames": 2.4471671598082034,
+        "length_mae_frames": 9.833333333333334,
+        "own": 0.015715467328370553,
+        "oracle": 0.05583126550868486,
+        "warp": 0.04631927212572374
+      }
+    }
+  },
+  "board_token_comparisons": {
+    "c": {
+      "token_agreement": 0.984396512161542,
+      "exact_requests": 3,
+      "paired_requests": 8,
+      "rows": [
+        {
+          "case": "BASIC5000_2405",
+          "reference": "ri05",
+          "equal_codes": 70,
+          "comparable_frames": 70,
+          "exact": true,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "ri05",
+          "equal_codes": 40,
+          "comparable_frames": 46,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "ri05",
+          "equal_codes": 457,
+          "comparable_frames": 462,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "ri05",
+          "equal_codes": 490,
+          "comparable_frames": 494,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_2405",
+          "reference": "jsut",
+          "equal_codes": 72,
+          "comparable_frames": 72,
+          "exact": true,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "jsut",
+          "equal_codes": 47,
+          "comparable_frames": 47,
+          "exact": true,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "jsut",
+          "equal_codes": 465,
+          "comparable_frames": 476,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "jsut",
+          "equal_codes": 504,
+          "comparable_frames": 512,
+          "exact": false,
+          "same_length": true
+        }
+      ]
+    },
+    "current": {
+      "token_agreement": 0.963363081258807,
+      "exact_requests": 0,
+      "paired_requests": 8,
+      "rows": [
+        {
+          "case": "BASIC5000_2405",
+          "reference": "ri05",
+          "equal_codes": 64,
+          "comparable_frames": 69,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "ri05",
+          "equal_codes": 42,
+          "comparable_frames": 44,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "ri05",
+          "equal_codes": 423,
+          "comparable_frames": 451,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "ri05",
+          "equal_codes": 471,
+          "comparable_frames": 482,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_2405",
+          "reference": "jsut",
+          "equal_codes": 62,
+          "comparable_frames": 71,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "jsut",
+          "equal_codes": 44,
+          "comparable_frames": 45,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "jsut",
+          "equal_codes": 456,
+          "comparable_frames": 467,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "jsut",
+          "equal_codes": 489,
+          "comparable_frames": 500,
+          "exact": false,
+          "same_length": true
+        }
+      ]
+    },
+    "d": {
+      "token_agreement": 0.9870069605568446,
+      "exact_requests": 2,
+      "paired_requests": 8,
+      "rows": [
+        {
+          "case": "BASIC5000_2405",
+          "reference": "ri05",
+          "equal_codes": 67,
+          "comparable_frames": 72,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "ri05",
+          "equal_codes": 45,
+          "comparable_frames": 45,
+          "exact": true,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "ri05",
+          "equal_codes": 454,
+          "comparable_frames": 462,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "ri05",
+          "equal_codes": 479,
+          "comparable_frames": 481,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_2405",
+          "reference": "jsut",
+          "equal_codes": 73,
+          "comparable_frames": 74,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "BASIC5000_4850",
+          "reference": "jsut",
+          "equal_codes": 46,
+          "comparable_frames": 46,
+          "exact": true,
+          "same_length": true
+        },
+        {
+          "case": "atelier",
+          "reference": "jsut",
+          "equal_codes": 477,
+          "comparable_frames": 478,
+          "exact": false,
+          "same_length": true
+        },
+        {
+          "case": "island",
+          "reference": "jsut",
+          "equal_codes": 486,
+          "comparable_frames": 497,
+          "exact": false,
+          "same_length": true
+        }
+      ]
+    }
+  },
+  "paired_case_bootstrap_d_minus_c_per": [
+    -0.025719881520860553,
+    0.005371900185333949
+  ],
+  "native_recording_asr": {
+    "recordings": 15,
+    "target_phones": 571,
+    "per": 0.0840630472854641
+  },
+  "teacher_matched": {
+    "teacher": {
+      "deletions": 23,
+      "substitutions": 116,
+      "insertions": 47,
+      "requests": 42,
+      "target_phones": 4105,
+      "per": 0.04531059683313033,
+      "mean_speaker_cosine": 0.929909212248666,
+      "mean_duration_s": 7.402857142857143,
+      "median_front_ms": 2.6996401138603687,
+      "median_s1_ms": 0.0,
+      "median_s2_ms": 51.07408086769283,
+      "median_dit_ms": 77.836187556386,
+      "median_vocoder_ms": 14.322093222290277,
+      "median_total_ms": 144.97016416862607,
+      "median_rtf": 0.04359406636412757
+    },
+    "current": {
+      "deletions": 227,
+      "substitutions": 348,
+      "insertions": 100,
+      "requests": 42,
+      "target_phones": 4105,
+      "per": 0.16443361753958588,
+      "mean_speaker_cosine": 0.9211079208623796,
+      "mean_duration_s": 7.400952380952381,
+      "median_front_ms": 2.7654266450554132,
+      "median_s1_ms": 23.549795150756836,
+      "median_s2_ms": 34.33898091316223,
+      "median_dit_ms": 97.85337932407856,
+      "median_vocoder_ms": 16.03285106830299,
+      "median_total_ms": 174.2107574827969,
+      "median_rtf": 0.0570751831043724
+    },
+    "c": {
+      "deletions": 54,
+      "substitutions": 139,
+      "insertions": 63,
+      "requests": 42,
+      "target_phones": 4105,
+      "per": 0.06236297198538368,
+      "mean_speaker_cosine": 0.922690266654605,
+      "mean_duration_s": 7.56,
+      "median_front_ms": 2.619605278596282,
+      "median_s1_ms": 23.10405788011849,
+      "median_s2_ms": 33.39405101723969,
+      "median_dit_ms": 96.12860321067274,
+      "median_vocoder_ms": 15.523896785452962,
+      "median_total_ms": 170.9502881858498,
+      "median_rtf": 0.05097671096012572
+    },
+    "d": {
+      "deletions": 42,
+      "substitutions": 133,
+      "insertions": 56,
+      "requests": 42,
+      "target_phones": 4105,
+      "per": 0.05627283800243606,
+      "mean_speaker_cosine": 0.9223283756346929,
+      "mean_duration_s": 7.467619047619047,
+      "median_front_ms": 2.6670785155147314,
+      "median_s1_ms": 23.090356262400746,
+      "median_s2_ms": 33.546535996720195,
+      "median_dit_ms": 96.27567697316408,
+      "median_vocoder_ms": 15.549976378679276,
+      "median_total_ms": 170.9280158393085,
+      "median_rtf": 0.04792700670226044
+    }
+  },
+  "board_matched_cuda": {
+    "c": {
+      "deletions": 20,
+      "substitutions": 47,
+      "insertions": 7,
+      "requests": 8,
+      "target_phones": 1114,
+      "per": 0.06642728904847396,
+      "mean_speaker_cosine": 0.9248061627149582,
+      "mean_duration_s": 10.895,
+      "median_front_ms": 8.952192962169647,
+      "median_s1_ms": 87.05813158303499,
+      "median_s2_ms": 33.81415759213269,
+      "median_dit_ms": 284.5567758195102,
+      "median_vocoder_ms": 46.050214441493154,
+      "median_total_ms": 461.7824691813439,
+      "median_rtf": 0.04609473005270963
+    },
+    "current": {
+      "deletions": 61,
+      "substitutions": 81,
+      "insertions": 29,
+      "requests": 8,
+      "target_phones": 1114,
+      "per": 0.15350089766606823,
+      "mean_speaker_cosine": 0.9226947650313377,
+      "mean_duration_s": 10.645,
+      "median_front_ms": 9.13490797393024,
+      "median_s1_ms": 103.54968486353755,
+      "median_s2_ms": 35.99827247671783,
+      "median_dit_ms": 287.091895705089,
+      "median_vocoder_ms": 46.217564260587096,
+      "median_total_ms": 483.22710348293185,
+      "median_rtf": 0.05262366804201188
+    },
+    "d": {
+      "deletions": 4,
+      "substitutions": 50,
+      "insertions": 25,
+      "requests": 8,
+      "target_phones": 1114,
+      "per": 0.07091561938958707,
+      "mean_speaker_cosine": 0.9234692677855492,
+      "mean_duration_s": 10.775,
+      "median_front_ms": 9.085021913051605,
+      "median_s1_ms": 87.70268759690225,
+      "median_s2_ms": 33.95704529248178,
+      "median_dit_ms": 244.89402398467064,
+      "median_vocoder_ms": 40.27109546586871,
+      "median_total_ms": 414.77393289096653,
+      "median_rtf": 0.04545436787021136
+    }
+  },
+  "paired_halves_asr": {
+    "c": {
+      "requests": 7,
+      "per": 0.045930232558139536
+    },
+    "c-oracle": {
+      "requests": 7,
+      "per": 0.05581395348837209
+    },
+    "c-warp": {
+      "requests": 7,
+      "per": 0.07325581395348837
+    },
+    "current": {
+      "requests": 7,
+      "per": 0.15232558139534882
+    },
+    "d": {
+      "requests": 7,
+      "per": 0.05058139534883721
+    },
+    "d-oracle": {
+      "requests": 7,
+      "per": 0.0686046511627907
+    },
+    "d-warp": {
+      "requests": 7,
+      "per": 0.1936046511627907
+    },
+    "teacher": {
+      "requests": 7,
+      "per": 0.04127906976744186
+    }
+  }
+}

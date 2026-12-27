@@ -1,0 +1,1 @@
+{"backend":"rk3588_c","mel_frames":136,"output_samples":65280,"repeats":3,"profile":false,"max_abs":0.000414773822,"rmse":7.29849076e-05,"reference_rms":0.00546423356,"relative_rmse":0.0133568426,"latency_ms":{"p50":167.311599,"p95":167.626885},"rtf_p50":0.12302323,"rknn_run_ms":{"p50":166.987000,"p95":167.302000,"samples":3}}

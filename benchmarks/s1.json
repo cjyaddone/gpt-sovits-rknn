@@ -1,0 +1,83 @@
+{
+  "prefill": {
+    "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+    "driver": "0.9.8",
+    "init_ms": 341.25,
+    "p50_ms": 605.413,
+    "min_ms": 594.538,
+    "max_ms": 671.874,
+    "repeats": 5,
+    "fp32_input_bytes": 825344,
+    "fp32_output_bytes": 39618560,
+    "inputs_set_p50_ms": 1.705,
+    "run_call_p50_ms": 565.252,
+    "outputs_get_and_release_p50_ms": 36.192
+  },
+  "fixed_input_decode": {
+    "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+    "driver": "0.9.8",
+    "init_ms": 502.498,
+    "p50_ms": 378.033,
+    "min_ms": 280.831,
+    "max_ms": 414.999,
+    "repeats": 10,
+    "fp32_input_bytes": 44044032,
+    "fp32_output_bytes": 100352,
+    "inputs_set_p50_ms": 181.695,
+    "run_call_p50_ms": 185.982,
+    "outputs_get_and_release_p50_ms": 0.15
+  },
+  "fixed_input_decode_accuracy": {
+    "hidden": {
+      "rmse_relative": 0.0024997626896947622,
+      "max_abs": 0.13658905029296875
+    },
+    "keys": {
+      "rmse_relative": 0.002596561098471284,
+      "max_abs": 0.02167510986328125
+    },
+    "values": {
+      "rmse_relative": 0.0032783534843474627,
+      "max_abs": 0.018246471881866455
+    },
+    "logits": {
+      "max_abs": 0.020046710968017578,
+      "cpu_top1": 492,
+      "board_top1": 492
+    }
+  },
+  "seeds": [
+    {
+      "seed": 875,
+      "tokens_cpu": 35,
+      "tokens_offloaded": 35,
+      "hybrid_matches_cpu": true,
+      "offloaded_matches_cpu": false,
+      "first_different_token_1_based": 3,
+      "cpu_total_ms": 3990.4860100359656,
+      "cpu_prefill_ms": 834.3252909835428,
+      "cpu_decode_p50_ms": 87.89248496759683,
+      "offloaded_decode_p50_ms": 343.08757696999237,
+      "hybrid_stage_sum_ms": 3763.307350006245,
+      "offloaded_stage_sum_ms": 12161.248937033408,
+      "first_different_pair": [
+        114,
+        699
+      ]
+    },
+    {
+      "seed": 876,
+      "tokens_cpu": 32,
+      "tokens_offloaded": 32,
+      "hybrid_matches_cpu": true,
+      "offloaded_matches_cpu": true,
+      "first_different_token_1_based": null,
+      "cpu_total_ms": 3746.3101449538954,
+      "cpu_prefill_ms": 790.8684539725073,
+      "cpu_decode_p50_ms": 90.35759948892519,
+      "offloaded_decode_p50_ms": 316.77046450204216,
+      "hybrid_stage_sum_ms": 3511.916969046753,
+      "offloaded_stage_sum_ms": 10848.292085999448
+    }
+  ]
+}

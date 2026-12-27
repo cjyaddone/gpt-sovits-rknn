@@ -1,0 +1,248 @@
+[
+  {
+    "variant": "half-two",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 1,
+    "seed": 876,
+    "front_ms": 11.081364937126637,
+    "s1_ms": 97.9767789831385,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 876.6764390747994,
+    "dit_ms": 2588.6064659571275,
+    "vocoder_ms": 1537.3741739895195,
+    "total_ms": 5111.7152229417115,
+    "chunk_ms": [
+      863.1637879880145,
+      861.5672370651737,
+      861.1629949882627
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5111715222941712,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "half-two",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 1,
+    "seed": 876,
+    "front_ms": 10.912494035437703,
+    "s1_ms": 97.8907379321754,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 881.803838070482,
+    "dit_ms": 2587.881979998201,
+    "vocoder_ms": 1538.7012319406494,
+    "total_ms": 5117.190281976946,
+    "chunk_ms": [
+      863.4434910491109,
+      861.1428700387478,
+      861.6704849991947
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5117190281976945,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "half-two",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 2,
+    "seed": 876,
+    "front_ms": 10.8416200382635,
+    "s1_ms": 96.72584396321326,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 875.5795019678771,
+    "dit_ms": 2584.9916209699586,
+    "vocoder_ms": 1535.730082076043,
+    "total_ms": 5103.868669015355,
+    "chunk_ms": [
+      860.7301699230447,
+      861.0743299359456,
+      861.566654057242
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5103868669015356,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "half-two",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 2,
+    "seed": 876,
+    "front_ms": 10.57300006505102,
+    "s1_ms": 95.85056989453733,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 891.1988200852647,
+    "dit_ms": 2589.28603597451,
+    "vocoder_ms": 1539.4437999930233,
+    "total_ms": 5126.352226012386,
+    "chunk_ms": [
+      862.1461830334738,
+      860.0815159734339,
+      865.4728680849075
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5126352226012386,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "half-two",
+    "case": "museum",
+    "reference": "ri05",
+    "repeat": 3,
+    "seed": 876,
+    "front_ms": 11.433691950514913,
+    "s1_ms": 95.68694804329425,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 889.4613959128037,
+    "dit_ms": 2584.1425959952176,
+    "vocoder_ms": 1539.2976769944653,
+    "total_ms": 5120.022308896296,
+    "chunk_ms": [
+      861.2796590896323,
+      860.1389729883522,
+      861.1014540074393
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      55,
+      66,
+      79,
+      50
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.5120022308896296,
+    "clipped_samples": 0
+  },
+  {
+    "variant": "half-two",
+    "case": "atelier",
+    "reference": "jsut",
+    "repeat": 3,
+    "seed": 876,
+    "front_ms": 10.451669106259942,
+    "s1_ms": 96.28718590829521,
+    "semantic_replay_ms": 0.0,
+    "s2_ms": 878.4681120887399,
+    "dit_ms": 2592.600470990874,
+    "vocoder_ms": 1539.2233049497008,
+    "total_ms": 5117.03074304387,
+    "chunk_ms": [
+      864.6019690204412,
+      863.0794989876449,
+      863.3679510094225
+    ],
+    "target_mel_frames": 1000,
+    "dit_target_frames": [
+      332,
+      332,
+      336
+    ],
+    "vocoder_windows": 3,
+    "vocoder_buckets": [
+      408,
+      408,
+      408
+    ],
+    "dit_steps": 2,
+    "semantic_counts": [
+      69,
+      60,
+      62,
+      59
+    ],
+    "duration_s": 10.0,
+    "rtf": 0.511703074304387,
+    "clipped_samples": 0
+  }
+]

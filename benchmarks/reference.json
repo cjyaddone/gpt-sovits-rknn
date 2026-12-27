@@ -1,0 +1,165 @@
+{
+  "frontend": "Japanese GPT-SoVITS; CPU FP32 on both devices; polyphase reference resampling on both devices",
+  "acoustic": "Fixed 512 frames, fully valid positions, 4 Euler steps, CFG 0, noise temperature 0.875",
+  "local": "RTX 3090 CUDA FP32; stage medians from 5 warm runs",
+  "board": "LubanCat RK3588S; Cortex-A76 CPU frontend (4 threads); RKNN FP16 DiT and vocoder via NPU; stage medians from 3 warm runs",
+  "rknn_runtime": {
+    "dit": "2.5.0",
+    "vocoder": "2.3.2",
+    "driver": "0.9.8"
+  },
+  "tests": [
+    {
+      "seed": 875,
+      "target_tokens": 35,
+      "reference_frames": 372,
+      "target_frames": 140,
+      "seconds": 1.4,
+      "tokens_equal": {
+        "reference_phones": true,
+        "target_phones": true,
+        "reference_tokens": true,
+        "target_tokens": true
+      },
+      "initial_noise_sha256": "c0995c6e993bedfe681d15179830a756df2bf70f1ead2c9d4d6fbcc40898427f",
+      "condition_error": {
+        "maximum_absolute_error": 0.0002732276916503906,
+        "relative_rmse": 7.346940997622897e-06
+      },
+      "time_embedding_error": {
+        "maximum_absolute_error": 2.6226043701171875e-06,
+        "relative_rmse": 5.951220969261905e-07
+      },
+      "normalized_target_mel_error": {
+        "maximum_absolute_error": 0.1427673101425171,
+        "relative_rmse": 0.02302553702090359
+      },
+      "pcm_error": {
+        "end_to_end": {
+          "maximum_absolute_error": 0.751624271273613,
+          "relative_rmse": 0.580194766805179
+        },
+        "board_vocoder_with_host_mel": {
+          "maximum_absolute_error": 0.022903800010681152,
+          "relative_rmse": 0.016361368905657453
+        },
+        "host_vocoder_with_board_mel": {
+          "maximum_absolute_error": 0.7521149963140488,
+          "relative_rmse": 0.5834359062788779
+        },
+        "same_board_mel_board_vs_host_vocoder": {
+          "maximum_absolute_error": 0.05087679624557495,
+          "relative_rmse": 0.018280139036572524
+        }
+      },
+      "wav_stats": {
+        "cuda_host": {
+          "peak": 0.9381389812921537,
+          "rms": 0.1403575838483925
+        },
+        "rk3588": {
+          "peak": 0.9384746848963896,
+          "rms": 0.14148851766412227
+        }
+      },
+      "timing_ms": {
+        "cuda_host": {
+          "dit": 176.9123380072415,
+          "vocoder": 14.879787340760231,
+          "reference_preprocessing": 1142.7381089888513,
+          "s1": 961.4391168579459,
+          "target_condition": 92.4916029907763,
+          "checkpoint_setup": 3184.5714235678315,
+          "cached_reference_stage_sum": 1245.722845196724,
+          "cached_reference_stage_sum_rtf": 0.8898020322833743
+        },
+        "rk3588": {
+          "dit": 2997.532,
+          "vocoder": 172.279929,
+          "reference_preprocessing": 4296.664384019095,
+          "s1": 4332.393409975339,
+          "target_condition": 306.97236803825945,
+          "checkpoint_setup": 10501.01706001442,
+          "cached_reference_stage_sum": 7809.177707013599,
+          "cached_reference_stage_sum_rtf": 5.577984076438285
+        }
+      }
+    },
+    {
+      "seed": 876,
+      "target_tokens": 32,
+      "reference_frames": 384,
+      "target_frames": 128,
+      "seconds": 1.28,
+      "tokens_equal": {
+        "reference_phones": true,
+        "target_phones": true,
+        "reference_tokens": true,
+        "target_tokens": true
+      },
+      "initial_noise_sha256": "411b88a17013233646e8e2d7ab0dd3189ff6d2ecb6681ae36843cb392b006aaf",
+      "condition_error": {
+        "maximum_absolute_error": 0.0002733469009399414,
+        "relative_rmse": 7.3121015748088816e-06
+      },
+      "time_embedding_error": {
+        "maximum_absolute_error": 2.6226043701171875e-06,
+        "relative_rmse": 5.951220969261905e-07
+      },
+      "normalized_target_mel_error": {
+        "maximum_absolute_error": 0.06324197351932526,
+        "relative_rmse": 0.02027943775070142
+      },
+      "pcm_error": {
+        "end_to_end": {
+          "maximum_absolute_error": 0.6032637357711792,
+          "relative_rmse": 0.4484756449965854
+        },
+        "board_vocoder_with_host_mel": {
+          "maximum_absolute_error": 0.09042991697788239,
+          "relative_rmse": 0.044213419324281425
+        },
+        "host_vocoder_with_board_mel": {
+          "maximum_absolute_error": 0.5984052643179893,
+          "relative_rmse": 0.4404492976630524
+        },
+        "same_board_mel_board_vs_host_vocoder": {
+          "maximum_absolute_error": 0.026175260543823242,
+          "relative_rmse": 0.019865740754935742
+        }
+      },
+      "wav_stats": {
+        "cuda_host": {
+          "peak": 0.9006012146366772,
+          "rms": 0.12625322946139025
+        },
+        "rk3588": {
+          "peak": 0.8935514389477218,
+          "rms": 0.12747205571669887
+        }
+      },
+      "timing_ms": {
+        "cuda_host": {
+          "dit": 176.65487714111805,
+          "vocoder": 14.711486641317606,
+          "reference_preprocessing": 1142.7381089888513,
+          "s1": 988.8472356833518,
+          "target_condition": 115.53060403093696,
+          "checkpoint_setup": 3184.5714235678315,
+          "cached_reference_stage_sum": 1295.7442034967244,
+          "cached_reference_stage_sum_rtf": 1.012300158981816
+        },
+        "rk3588": {
+          "dit": 3000.607,
+          "vocoder": 157.800721,
+          "reference_preprocessing": 4296.664384019095,
+          "s1": 4026.4065630035475,
+          "target_condition": 267.4374599591829,
+          "checkpoint_setup": 10501.01706001442,
+          "cached_reference_stage_sum": 7452.25174396273,
+          "cached_reference_stage_sum_rtf": 5.822071674970883
+        }
+      }
+    }
+  ]
+}

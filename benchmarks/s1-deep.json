@@ -1,0 +1,290 @@
+{
+  "A": {
+    "active_history": 64,
+    "capacity_sweep": [
+      {
+        "capacity": 64,
+        "standard": {
+          "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+          "driver": "0.9.8",
+          "init_ms": 372.428,
+          "p50_ms": 51.489,
+          "min_ms": 51.009,
+          "max_ms": 52.814,
+          "repeats": 11,
+          "fp32_input_bytes": 6293760,
+          "fp32_output_bytes": 100352,
+          "inputs_set_p50_ms": 23.56,
+          "run_call_p50_ms": 27.642,
+          "outputs_get_and_release_p50_ms": 0.142,
+          "profile_enabled": false,
+          "perf_run_samples": 11,
+          "perf_run_p50_ms": 27.64
+        },
+        "persistent": {
+          "capacity": 64,
+          "cache_updates": false,
+          "repeats": 11,
+          "p50_ms": 27.504,
+          "cache_update_and_sync_p50_ms": 0.0,
+          "run_call_p50_ms": 27.499,
+          "output_sync_p50_ms": 0.005
+        },
+        "detail_exit": 139,
+        "bound_matches_standard": {
+          "hidden": true,
+          "keys": true,
+          "values": true
+        }
+      },
+      {
+        "capacity": 128,
+        "standard": {
+          "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+          "driver": "0.9.8",
+          "init_ms": 384.922,
+          "p50_ms": 89.627,
+          "min_ms": 89.277,
+          "max_ms": 91.557,
+          "repeats": 11,
+          "fp32_input_bytes": 12585472,
+          "fp32_output_bytes": 100352,
+          "inputs_set_p50_ms": 47.169,
+          "run_call_p50_ms": 42.208,
+          "outputs_get_and_release_p50_ms": 0.155,
+          "profile_enabled": false,
+          "perf_run_samples": 11,
+          "perf_run_p50_ms": 42.206
+        },
+        "persistent": {
+          "capacity": 128,
+          "cache_updates": false,
+          "repeats": 11,
+          "p50_ms": 42.415,
+          "cache_update_and_sync_p50_ms": 0.0,
+          "run_call_p50_ms": 42.41,
+          "output_sync_p50_ms": 0.004
+        },
+        "detail_exit": 139,
+        "bound_matches_standard": {
+          "hidden": true,
+          "keys": true,
+          "values": true
+        }
+      },
+      {
+        "capacity": 256,
+        "standard": {
+          "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+          "driver": "0.9.8",
+          "init_ms": 369.94,
+          "p50_ms": 163.105,
+          "min_ms": 159.559,
+          "max_ms": 229.866,
+          "repeats": 11,
+          "fp32_input_bytes": 25168896,
+          "fp32_output_bytes": 100352,
+          "inputs_set_p50_ms": 95.396,
+          "run_call_p50_ms": 68.008,
+          "outputs_get_and_release_p50_ms": 0.169,
+          "profile_enabled": false,
+          "perf_run_samples": 11,
+          "perf_run_p50_ms": 68.006
+        },
+        "persistent": {
+          "capacity": 256,
+          "cache_updates": false,
+          "repeats": 11,
+          "p50_ms": 65.273,
+          "cache_update_and_sync_p50_ms": 0.0,
+          "run_call_p50_ms": 65.265,
+          "output_sync_p50_ms": 0.004
+        },
+        "detail_exit": 139,
+        "bound_matches_standard": {
+          "hidden": true,
+          "keys": true,
+          "values": true
+        }
+      },
+      {
+        "capacity": 448,
+        "standard": {
+          "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+          "driver": "0.9.8",
+          "init_ms": 445.239,
+          "p50_ms": 338.789,
+          "min_ms": 281.483,
+          "max_ms": 425.189,
+          "repeats": 11,
+          "fp32_input_bytes": 44044032,
+          "fp32_output_bytes": 100352,
+          "inputs_set_p50_ms": 182.602,
+          "run_call_p50_ms": 148.367,
+          "outputs_get_and_release_p50_ms": 0.195,
+          "profile_enabled": false,
+          "perf_run_samples": 11,
+          "perf_run_p50_ms": 148.365
+        },
+        "persistent": {
+          "capacity": 448,
+          "cache_updates": false,
+          "repeats": 11,
+          "p50_ms": 115.371,
+          "cache_update_and_sync_p50_ms": 0.0,
+          "run_call_p50_ms": 115.36,
+          "output_sync_p50_ms": 0.006
+        },
+        "detail_exit": 139,
+        "bound_matches_standard": {
+          "hidden": true,
+          "keys": true,
+          "values": true
+        }
+      }
+    ],
+    "alternate_profiler": {
+      "sdk": "2.3.2 (429f97ae6b@2025-04-09T09:09:27)",
+      "driver": "0.9.8",
+      "init_ms": 317.122,
+      "p50_ms": 211.125,
+      "min_ms": 211.111,
+      "max_ms": 215.564,
+      "repeats": 3,
+      "fp32_input_bytes": 44044032,
+      "fp32_output_bytes": 100352,
+      "inputs_set_p50_ms": 91.61,
+      "run_call_p50_ms": 119.365,
+      "outputs_get_and_release_p50_ms": 0.151,
+      "profile_enabled": true,
+      "perf_run_samples": 3,
+      "perf_run_p50_ms": 119.362
+    },
+    "profile_groups": {
+      "CPU_other": {
+        "rows": 7,
+        "time_us": 16
+      },
+      "NPU_other": {
+        "rows": 25,
+        "time_us": 1453
+      },
+      "NPU_layout": {
+        "rows": 181,
+        "time_us": 72292
+      },
+      "NPU_qkv": {
+        "rows": 24,
+        "time_us": 4394
+      },
+      "NPU_qk": {
+        "rows": 48,
+        "time_us": 5589
+      },
+      "NPU_softmax": {
+        "rows": 24,
+        "time_us": 4573
+      },
+      "NPU_av": {
+        "rows": 24,
+        "time_us": 10482
+      },
+      "NPU_attention_output_projection": {
+        "rows": 24,
+        "time_us": 2172
+      },
+      "NPU_layernorm": {
+        "rows": 48,
+        "time_us": 2372
+      },
+      "NPU_ffn": {
+        "rows": 48,
+        "time_us": 11293
+      }
+    }
+  },
+  "B": {
+    "active_history": 403,
+    "standard": {
+      "sdk": "2.5.0 (74ea630ce8@2026-09-30T09:41:17)",
+      "driver": "0.9.8",
+      "init_ms": 484.915,
+      "p50_ms": 288.753,
+      "min_ms": 279.356,
+      "max_ms": 425.12,
+      "repeats": 11,
+      "fp32_input_bytes": 44044032,
+      "fp32_output_bytes": 100352,
+      "inputs_set_p50_ms": 165.072,
+      "run_call_p50_ms": 117.586,
+      "outputs_get_and_release_p50_ms": 0.167,
+      "profile_enabled": false,
+      "perf_run_samples": 11,
+      "perf_run_p50_ms": 117.585
+    },
+    "persistent": {
+      "capacity": 448,
+      "cache_updates": false,
+      "repeats": 11,
+      "p50_ms": 114.692,
+      "cache_update_and_sync_p50_ms": 0.0,
+      "run_call_p50_ms": 114.683,
+      "output_sync_p50_ms": 0.009
+    },
+    "update": {
+      "capacity": 448,
+      "cache_updates": true,
+      "repeats": 11,
+      "p50_ms": 115.346,
+      "cache_update_and_sync_p50_ms": 0.566,
+      "run_call_p50_ms": 114.788,
+      "output_sync_p50_ms": 0.005
+    },
+    "initial_exact": {
+      "hidden": true,
+      "keys": true,
+      "values": true
+    },
+    "after_11_updates": {
+      "hidden": {
+        "exact": true,
+        "max_abs": 0.0
+      },
+      "keys": {
+        "exact": true,
+        "max_abs": 0.0
+      },
+      "values": {
+        "exact": true,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "C": {
+    "adapter_fp32": {
+      "prefill_positions": 403,
+      "prefill_logit_max_abs": 0.0,
+      "decode_logit_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "converter": {
+      "load_huggingface": 0,
+      "build": 0,
+      "export": 0
+    },
+    "rkllm_device_init": "Get device properties failed\nrkllm_init rc=-1\n",
+    "rkllm_after_device_alias": "E rkllm: Tensor output_norm.weight not foundrkllm_init rc=-1\n",
+    "rkllm_non_equivalent_extra_norm_control": "E rkllm: Tensor blk.0.ffn_norm.weight not foundrkllm_init rc=-1\n",
+    "teacher_trace": "board/deep/teacher/teacher.json"
+  }
+}

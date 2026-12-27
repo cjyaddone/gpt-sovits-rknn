@@ -1,0 +1,19 @@
+{
+  "language": "ja",
+  "model": "whisper-base local",
+  "do_sample": false,
+  "max_new_tokens": 128,
+  "segmentation_target_seconds": 7,
+  "boundaries": "closest available S1 phrase boundary to evenly spaced targets, maintaining strictly increasing boundaries",
+  "anomalies": {
+    "repeated_symbol_min": 8,
+    "repeated_text_ngram": [
+      2,
+      10
+    ],
+    "repeated_text_min": 5,
+    "flag_token_limit": true,
+    "flag_empty_text": true
+  },
+  "scoring": "Keep all samples. Report unfiltered micro-PER, insertions, substitutions and deletions. Label anomalies for listening."
+}

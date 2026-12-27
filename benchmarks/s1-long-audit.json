@@ -1,0 +1,1184 @@
+{
+  "seed": 876,
+  "student_five": {
+    "median": {
+      "front_ms": 15.45861002523452,
+      "s1_ms": 101.73569002654403,
+      "s2_ms": 1468.8161470694467,
+      "dit_ms": 6339.067802065983,
+      "vocoder_ms": 2500.003018998541,
+      "total_ms": 10434.148712083697,
+      "duration_s": 15.52,
+      "rtf": 0.6723033963971454
+    },
+    "windows": [
+      {
+        "input": [
+          0,
+          408
+        ],
+        "kept": [
+          0,
+          347
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.27211999986320734,
+        "submit_ms": 0.34707701206207275,
+        "run_ms": 498.3186539411545,
+        "readback_ms": 0.5506550073623657,
+        "copy_release_ms": 0.07174909114837646
+      },
+      {
+        "input": [
+          286,
+          694
+        ],
+        "kept": [
+          347,
+          633
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.3441600129008293,
+        "submit_ms": 0.34561800956726074,
+        "run_ms": 498.66981291770935,
+        "readback_ms": 0.5419059991836548,
+        "copy_release_ms": 0.06970703601837158
+      },
+      {
+        "input": [
+          572,
+          980
+        ],
+        "kept": [
+          633,
+          919
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.34445198252797127,
+        "submit_ms": 0.3453260660171509,
+        "run_ms": 498.0398269891739,
+        "readback_ms": 0.5290720462799072,
+        "copy_release_ms": 0.07204091548919678
+      },
+      {
+        "input": [
+          858,
+          1266
+        ],
+        "kept": [
+          919,
+          1205
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.32986910082399845,
+        "submit_ms": 0.344743013381958,
+        "run_ms": 498.25827991962433,
+        "readback_ms": 0.5827380418777466,
+        "copy_release_ms": 0.07058203220367432
+      },
+      {
+        "input": [
+          1144,
+          1552
+        ],
+        "kept": [
+          1205,
+          1552
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.34445105120539665,
+        "submit_ms": 0.34503495693206787,
+        "run_ms": 498.39419400691986,
+        "readback_ms": 0.5334470272064209,
+        "copy_release_ms": 0.07379090785980225
+      }
+    ],
+    "overlaps": [
+      122,
+      122,
+      122,
+      122
+    ],
+    "extra_mel_frames": 488,
+    "median_rknn_dit_run_ms": 5937.801930069923,
+    "vocoder_call_medians_ms": {
+      "denorm_and_pack_ms": 1.8050879007205367,
+      "submit_ms": 1.7315919399261475,
+      "run_ms": 2491.680767774582,
+      "readback_ms": 2.7077800035476685,
+      "copy_release_ms": 0.3599090576171875
+    },
+    "non_dit_median_ms": 4094.9082479346544,
+    "dit_trace": [
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 124,
+        "rolling_reference_frames": 0,
+        "rolling_target": null,
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          741.729199051857,
+          741.5279530286789
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          356,
+          388
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          741.5746190547943,
+          742.1232330799103
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          744,
+          776
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          743.1026300191879,
+          741.9712769985199
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          1132,
+          1164
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          741.2237510681152,
+          741.2642910480499
+        ]
+      }
+    ]
+  },
+  "student_four": {
+    "median": {
+      "front_ms": 15.602107043378055,
+      "s1_ms": 103.58890297356993,
+      "s2_ms": 1458.3183970535174,
+      "dit_ms": 6349.656258011237,
+      "vocoder_ms": 1999.373828060925,
+      "total_ms": 9927.196605014615,
+      "duration_s": 15.52,
+      "rtf": 0.6396389565086736
+    },
+    "windows": [
+      {
+        "input": [
+          0,
+          408
+        ],
+        "kept": [
+          0,
+          394
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.11928996536880732,
+        "submit_ms": 0.3491179943084717,
+        "run_ms": 498.46594190597534,
+        "readback_ms": 0.559406042098999,
+        "copy_release_ms": 0.06999897956848145
+      },
+      {
+        "input": [
+          381,
+          789
+        ],
+        "kept": [
+          394,
+          776
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.13562198728322983,
+        "submit_ms": 0.3459099531173706,
+        "run_ms": 498.10982501506805,
+        "readback_ms": 0.5419059991836548,
+        "copy_release_ms": 0.07116496562957764
+      },
+      {
+        "input": [
+          763,
+          1171
+        ],
+        "kept": [
+          776,
+          1157
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.23770297411829233,
+        "submit_ms": 0.3464930057525635,
+        "run_ms": 497.7741230726242,
+        "readback_ms": 0.5751559734344482,
+        "copy_release_ms": 0.07116496562957764
+      },
+      {
+        "input": [
+          1144,
+          1552
+        ],
+        "kept": [
+          1157,
+          1552
+        ],
+        "padding_frames": 0,
+        "denorm_and_pack_ms": 0.13387203216552734,
+        "submit_ms": 0.34561896324157715,
+        "run_ms": 498.1728229522705,
+        "readback_ms": 0.5217810869216919,
+        "copy_release_ms": 0.07058191299438477
+      }
+    ],
+    "overlaps": [
+      27,
+      26,
+      27
+    ],
+    "extra_mel_frames": 80,
+    "median_rknn_dit_run_ms": 5944.998371362686,
+    "vocoder_call_medians_ms": {
+      "denorm_and_pack_ms": 0.6264869589358568,
+      "submit_ms": 1.3690550327301025,
+      "run_ms": 1992.522712945938,
+      "readback_ms": 2.169373035430908,
+      "copy_release_ms": 0.28291189670562744
+    },
+    "non_dit_median_ms": 3574.673319933936,
+    "dit_trace": [
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 124,
+        "rolling_reference_frames": 0,
+        "rolling_target": null,
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          743.2656691074371,
+          742.7004300355911
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          356,
+          388
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          742.19673204422,
+          743.0842549800873
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          744,
+          776
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          742.8485940694809,
+          742.7934690713882
+        ]
+      },
+      {
+        "target_frames": 388,
+        "reference_frames": 124,
+        "original_reference_frames": 92,
+        "rolling_reference_frames": 32,
+        "rolling_target": [
+          1132,
+          1164
+        ],
+        "euler_calls": 2,
+        "x_shape": [
+          1,
+          100,
+          512
+        ],
+        "condition_shape": [
+          1,
+          512,
+          1024
+        ],
+        "valid_frames": 512,
+        "padding_frames": 0,
+        "rknn_run_ms": [
+          743.7241590023041,
+          744.3850630521774
+        ]
+      }
+    ]
+  },
+  "decoded_mel_bitwise_equal": true,
+  "pcm_float32_bitwise_equal": true,
+  "n_equal_pcm_samples": 744960,
+  "wav_bitwise_equal": true,
+  "s2": {
+    "torch": "2.10.0+cpu",
+    "semantic_codes": 388,
+    "phones": 272,
+    "output_shape": [
+      1,
+      512,
+      1552
+    ],
+    "median_total_ms": 1462.0741150574759,
+    "module_medians_ms": {
+      "vq_decode": 0.6757780211046338,
+      "ssl_proj": 3.422057954594493,
+      "encoder_ssl": 155.79736698418856,
+      "phone_embedding": 0.10324805043637753,
+      "encoder_text": 81.7814189940691,
+      "mrte": 31.885243020951748,
+      "encoder2": 156.11440199427307,
+      "posterior_projection": 2.3831609869375825,
+      "bridge": 3.3021840499714017,
+      "wns1": 1022.6963320747018
+    },
+    "other_median_ms": 5.0504005048424006,
+    "runs": [
+      {
+        "total_ms": 1456.8633009912446,
+        "modules_ms": {
+          "vq_decode": 0.6270710146054626,
+          "ssl_proj": 5.541849066503346,
+          "encoder_ssl": 154.77597003336996,
+          "phone_embedding": 0.11899799574166536,
+          "encoder_text": 79.63771105278283,
+          "mrte": 31.79424407426268,
+          "encoder2": 151.24599903356284,
+          "posterior_projection": 2.2667880402877927,
+          "bridge": 3.1079381005838513,
+          "wns1": 1022.6963320747018
+        },
+        "other_ms": 5.0504005048424006
+      },
+      {
+        "total_ms": 1462.0741150574759,
+        "modules_ms": {
+          "vq_decode": 0.6757780211046338,
+          "ssl_proj": 3.1881449976935983,
+          "encoder_ssl": 158.9475959772244,
+          "phone_embedding": 0.13299798592925072,
+          "encoder_text": 84.21328698750585,
+          "mrte": 32.30202500708401,
+          "encoder2": 161.85953794047236,
+          "posterior_projection": 3.1344799790531397,
+          "bridge": 3.222269006073475,
+          "wns1": 1009.9294609390199
+        },
+        "other_ms": 4.46853821631521
+      },
+      {
+        "total_ms": 1456.3546440331265,
+        "modules_ms": {
+          "vq_decode": 0.666735926643014,
+          "ssl_proj": 4.074210999533534,
+          "encoder_ssl": 153.44570495653898,
+          "phone_embedding": 0.0918729929253459,
+          "encoder_text": 85.58088506106287,
+          "mrte": 31.621873029507697,
+          "encoder2": 153.77148997504264,
+          "posterior_projection": 2.6497389189898968,
+          "bridge": 3.3021840499714017,
+          "wns1": 1016.3751660147682
+        },
+        "other_ms": 4.774782108142972
+      },
+      {
+        "total_ms": 1470.434281975031,
+        "modules_ms": {
+          "vq_decode": 0.6918200524523854,
+          "ssl_proj": 3.422057954594493,
+          "encoder_ssl": 155.79736698418856,
+          "phone_embedding": 0.09391503408551216,
+          "encoder_text": 81.7814189940691,
+          "mrte": 31.885243020951748,
+          "encoder2": 156.11440199427307,
+          "posterior_projection": 2.3831609869375825,
+          "bridge": 3.323183977045119,
+          "wns1": 1029.6253201086074
+        },
+        "other_ms": 5.316392867825925
+      },
+      {
+        "total_ms": 1472.215746063739,
+        "modules_ms": {
+          "vq_decode": 0.6970699178054929,
+          "ssl_proj": 3.2782680355012417,
+          "encoder_ssl": 159.73303792998195,
+          "phone_embedding": 0.10324805043637753,
+          "encoder_text": 80.48032002989203,
+          "mrte": 32.72260108496994,
+          "encoder2": 156.9351360667497,
+          "posterior_projection": 2.1011250792071223,
+          "bridge": 3.352349973283708,
+          "wns1": 1026.3140939641744
+        },
+        "other_ms": 6.498495931737125
+      }
+    ],
+    "operator_totals": [
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 954.8227570000009,
+        "cpu_inclusive_ms": 1132.7239420000008,
+        "calls": 100
+      },
+      {
+        "operator": "aten::copy_",
+        "self_cpu_ms": 208.26219999999907,
+        "cpu_inclusive_ms": 208.26219999999907,
+        "calls": 300
+      },
+      {
+        "operator": "aten::bmm",
+        "self_cpu_ms": 120.20511200000043,
+        "cpu_inclusive_ms": 122.27415500000018,
+        "calls": 50
+      },
+      {
+        "operator": "aten::add",
+        "self_cpu_ms": 30.86121700000037,
+        "cpu_inclusive_ms": 30.86121700000037,
+        "calls": 74
+      },
+      {
+        "operator": "aten::tanh",
+        "self_cpu_ms": 20.76712900000019,
+        "cpu_inclusive_ms": 20.76712900000019,
+        "calls": 8
+      },
+      {
+        "operator": "aten::_weight_norm_interface",
+        "self_cpu_ms": 16.776919000000053,
+        "cpu_inclusive_ms": 17.377448999999906,
+        "calls": 17
+      },
+      {
+        "operator": "aten::fill_",
+        "self_cpu_ms": 16.122717999999967,
+        "cpu_inclusive_ms": 16.122717999999967,
+        "calls": 99
+      },
+      {
+        "operator": "aten::mul",
+        "self_cpu_ms": 13.678903000000092,
+        "cpu_inclusive_ms": 13.678903000000092,
+        "calls": 75
+      },
+      {
+        "operator": "aten::_softmax",
+        "self_cpu_ms": 10.043632999999966,
+        "cpu_inclusive_ms": 10.043632999999966,
+        "calls": 13
+      },
+      {
+        "operator": "aten::sigmoid",
+        "self_cpu_ms": 8.396917000000016,
+        "cpu_inclusive_ms": 8.396917000000016,
+        "calls": 8
+      },
+      {
+        "operator": "aten::empty",
+        "self_cpu_ms": 5.54974000000046,
+        "cpu_inclusive_ms": 5.54974000000046,
+        "calls": 562
+      },
+      {
+        "operator": "aten::masked_fill_",
+        "self_cpu_ms": 3.23422700000005,
+        "cpu_inclusive_ms": 3.23422700000005,
+        "calls": 13
+      },
+      {
+        "operator": "aten::_convolution",
+        "self_cpu_ms": 2.840490000000442,
+        "cpu_inclusive_ms": 1141.5720560000004,
+        "calls": 101
+      },
+      {
+        "operator": "aten::eq",
+        "self_cpu_ms": 2.130877999999968,
+        "cpu_inclusive_ms": 2.5053699999999517,
+        "calls": 13
+      },
+      {
+        "operator": "aten::as_strided",
+        "self_cpu_ms": 2.0451419999988496,
+        "cpu_inclusive_ms": 2.0451419999988496,
+        "calls": 1168
+      },
+      {
+        "operator": "aten::select",
+        "self_cpu_ms": 1.6227829999994565,
+        "cpu_inclusive_ms": 2.0807049999995573,
+        "calls": 325
+      },
+      {
+        "operator": "aten::clamp_min",
+        "self_cpu_ms": 1.6111339999999763,
+        "cpu_inclusive_ms": 1.6111339999999763,
+        "calls": 12
+      },
+      {
+        "operator": "aten::constant_pad_nd",
+        "self_cpu_ms": 1.5936430000003456,
+        "cpu_inclusive_ms": 47.88780099999972,
+        "calls": 96
+      },
+      {
+        "operator": "aten::matmul",
+        "self_cpu_ms": 1.5723460000000087,
+        "cpu_inclusive_ms": 125.34009199999993,
+        "calls": 50
+      },
+      {
+        "operator": "aten::div",
+        "self_cpu_ms": 1.526554999999862,
+        "cpu_inclusive_ms": 2.019168999999951,
+        "calls": 25
+      },
+      {
+        "operator": "aten::native_layer_norm",
+        "self_cpu_ms": 1.4416749999997265,
+        "cpu_inclusive_ms": 1.9672550000000628,
+        "calls": 24
+      },
+      {
+        "operator": "aten::slice",
+        "self_cpu_ms": 1.3436840000001722,
+        "cpu_inclusive_ms": 1.8138379999993377,
+        "calls": 244
+      },
+      {
+        "operator": "aten::clone",
+        "self_cpu_ms": 1.1835589999988152,
+        "cpu_inclusive_ms": 184.65604199999913,
+        "calls": 162
+      },
+      {
+        "operator": "aten::masked_fill",
+        "self_cpu_ms": 1.0858529999999518,
+        "cpu_inclusive_ms": 9.014656000000016,
+        "calls": 13
+      }
+    ],
+    "operator_shapes": [
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 624.307694,
+        "calls": 8,
+        "input_shapes": [
+          [
+            1,
+            512,
+            1,
+            1552
+          ],
+          [
+            1024,
+            512,
+            1,
+            5
+          ],
+          [
+            1024
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::copy_",
+        "self_cpu_ms": 151.56740799999912,
+        "calls": 15,
+        "input_shapes": [
+          [
+            1,
+            1024,
+            1,
+            1552
+          ],
+          [
+            1,
+            1024,
+            1,
+            1552
+          ],
+          []
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 127.6062990000007,
+        "calls": 7,
+        "input_shapes": [
+          [
+            1,
+            512,
+            1,
+            1552
+          ],
+          [
+            1024,
+            512,
+            1,
+            1
+          ],
+          [
+            1024
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 44.45144899999985,
+        "calls": 6,
+        "input_shapes": [
+          [
+            1,
+            768,
+            1,
+            778
+          ],
+          [
+            192,
+            768,
+            1,
+            3
+          ],
+          [
+            192
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 41.114264999999996,
+        "calls": 6,
+        "input_shapes": [
+          [
+            1,
+            192,
+            1,
+            778
+          ],
+          [
+            768,
+            192,
+            1,
+            3
+          ],
+          [
+            768
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::bmm",
+        "self_cpu_ms": 39.50312900000003,
+        "calls": 6,
+        "input_shapes": [
+          [
+            2,
+            776,
+            96
+          ],
+          [
+            2,
+            96,
+            1551
+          ]
+        ]
+      },
+      {
+        "operator": "aten::bmm",
+        "self_cpu_ms": 28.886965000000377,
+        "calls": 6,
+        "input_shapes": [
+          [
+            2,
+            776,
+            1551
+          ],
+          [
+            2,
+            1551,
+            96
+          ]
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 26.299644000000086,
+        "calls": 3,
+        "input_shapes": [
+          [
+            1,
+            512,
+            1,
+            1552
+          ],
+          [
+            512,
+            512,
+            1,
+            1
+          ],
+          [
+            512
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 23.38449500000036,
+        "calls": 24,
+        "input_shapes": [
+          [
+            1,
+            192,
+            1,
+            776
+          ],
+          [
+            192,
+            192,
+            1,
+            1
+          ],
+          [
+            192
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::tanh",
+        "self_cpu_ms": 20.76712900000019,
+        "calls": 8,
+        "input_shapes": [
+          [
+            1,
+            512,
+            1552
+          ]
+        ]
+      },
+      {
+        "operator": "aten::bmm",
+        "self_cpu_ms": 18.64879499999988,
+        "calls": 6,
+        "input_shapes": [
+          [
+            2,
+            776,
+            96
+          ],
+          [
+            2,
+            96,
+            776
+          ]
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 15.97952199999988,
+        "calls": 6,
+        "input_shapes": [
+          [
+            1,
+            192,
+            1,
+            274
+          ],
+          [
+            768,
+            192,
+            1,
+            3
+          ],
+          [
+            768
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 15.903977999999915,
+        "calls": 6,
+        "input_shapes": [
+          [
+            1,
+            768,
+            1,
+            274
+          ],
+          [
+            192,
+            768,
+            1,
+            3
+          ],
+          [
+            192
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::bmm",
+        "self_cpu_ms": 14.90853600000008,
+        "calls": 6,
+        "input_shapes": [
+          [
+            2,
+            776,
+            776
+          ],
+          [
+            2,
+            776,
+            96
+          ]
+        ]
+      },
+      {
+        "operator": "aten::mkldnn_convolution",
+        "self_cpu_ms": 11.218732000000076,
+        "calls": 24,
+        "input_shapes": [
+          [
+            1,
+            192,
+            1,
+            272
+          ],
+          [
+            192,
+            192,
+            1,
+            1
+          ],
+          [
+            192
+          ],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "operator": "aten::_weight_norm_interface",
+        "self_cpu_ms": 10.91015799999988,
+        "calls": 8,
+        "input_shapes": [
+          [
+            1024,
+            512,
+            5
+          ],
+          [
+            1024,
+            1,
+            1
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  "rk_quality": {
+    "results": [
+      {
+        "case": "four",
+        "backend": "rk3588",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.3763440860215054,
+          "reference_units": 93,
+          "deletions": 3,
+          "substitutions": 21,
+          "insertions": 11
+        },
+        "phoneme_errors": {
+          "rate": 0.21890547263681592,
+          "reference_units": 201,
+          "deletions": 6,
+          "substitutions": 26,
+          "insertions": 12
+        },
+        "reference_speaker_cosine": 0.9565222263336182
+      },
+      {
+        "case": "student",
+        "backend": "rk3588",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.3763440860215054,
+          "reference_units": 93,
+          "deletions": 3,
+          "substitutions": 21,
+          "insertions": 11
+        },
+        "phoneme_errors": {
+          "rate": 0.21890547263681592,
+          "reference_units": 201,
+          "deletions": 6,
+          "substitutions": 26,
+          "insertions": 12
+        },
+        "reference_speaker_cosine": 0.9565222263336182
+      },
+      {
+        "case": "whole",
+        "backend": "rk3588",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.08602150537634409,
+          "reference_units": 93,
+          "deletions": 2,
+          "substitutions": 6,
+          "insertions": 0
+        },
+        "phoneme_errors": {
+          "rate": 0.05472636815920398,
+          "reference_units": 201,
+          "deletions": 1,
+          "substitutions": 5,
+          "insertions": 5
+        },
+        "reference_speaker_cosine": 0.9640324115753174
+      }
+    ],
+    "pairs": []
+  },
+  "cuda_quality": {
+    "results": [
+      {
+        "case": "clauses",
+        "backend": "cuda",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.08602150537634409,
+          "reference_units": 93,
+          "deletions": 3,
+          "substitutions": 5,
+          "insertions": 0
+        },
+        "phoneme_errors": {
+          "rate": 0.05970149253731343,
+          "reference_units": 201,
+          "deletions": 2,
+          "substitutions": 9,
+          "insertions": 1
+        },
+        "reference_speaker_cosine": 0.9595819711685181
+      },
+      {
+        "case": "student",
+        "backend": "cuda",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.3548387096774194,
+          "reference_units": 93,
+          "deletions": 3,
+          "substitutions": 24,
+          "insertions": 6
+        },
+        "phoneme_errors": {
+          "rate": 0.24378109452736318,
+          "reference_units": 201,
+          "deletions": 8,
+          "substitutions": 31,
+          "insertions": 10
+        },
+        "reference_speaker_cosine": 0.9522969722747803
+      },
+      {
+        "case": "whole",
+        "backend": "cuda",
+        "seed": 876,
+        "character_errors": {
+          "rate": 0.08602150537634409,
+          "reference_units": 93,
+          "deletions": 2,
+          "substitutions": 6,
+          "insertions": 0
+        },
+        "phoneme_errors": {
+          "rate": 0.05472636815920398,
+          "reference_units": 201,
+          "deletions": 1,
+          "substitutions": 5,
+          "insertions": 5
+        },
+        "reference_speaker_cosine": 0.965027391910553
+      }
+    ],
+    "pairs": []
+  },
+  "teacher_rk": {
+    "duration": 16.56
+  },
+  "vocoder_same_window": {
+    "backend": "rk3588_c",
+    "mel_frames": 408,
+    "output_samples": 195840,
+    "repeats": 3,
+    "profile": false,
+    "max_abs": 0.00911414623,
+    "rmse": 0.000445038712,
+    "reference_rms": 0.12628378,
+    "relative_rmse": 0.00352411617,
+    "latency_ms": {
+      "p50": 499.346759,
+      "p95": 499.790666
+    },
+    "rtf_p50": 0.12238891,
+    "rknn_run_ms": {
+      "p50": 498.462,
+      "p95": 498.91,
+      "samples": 3
+    }
+  }
+}
